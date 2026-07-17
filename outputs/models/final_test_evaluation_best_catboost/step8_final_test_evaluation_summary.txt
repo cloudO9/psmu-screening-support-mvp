@@ -1,0 +1,44 @@
+STEP 8 FINAL TEST EVALUATION SUMMARY
+
+Selected model:
+catboost_undersample_not_at_risk_3_to_1_ratio_class_weight
+
+Selected features:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Methodological note:
+The model and threshold were selected using validation results. The test set was used only for final evaluation.
+
+Final selected threshold test result:
+- Threshold: 0.56
+- Accuracy: 0.7892690513219285
+- Precision: 0.13120567375886524
+- Recall: 0.5873015873015873
+- F1-score: 0.2144927536231884
+- ROC-AUC: 0.7523394203688563
+- PR-AUC: 0.18098710820093908
+- True positives: 37
+- False positives: 245
+- False negatives: 26
+- True negatives: 978
+
+Default threshold 0.50 test result:
+- Precision: 0.10951008645533142
+- Recall: 0.6031746031746031
+- F1-score: 0.18536585365853658
+
+Previous final CatBoost comparison:
+- Previous threshold: 0.45
+- Previous precision: 0.09420289855072464
+- Previous recall: 0.6190476190476191
+- Previous F1-score: 0.16352201257861634
+
+Interpretation:
+Compare the new selected model against the previous final CatBoost model before deciding the final deployment model.

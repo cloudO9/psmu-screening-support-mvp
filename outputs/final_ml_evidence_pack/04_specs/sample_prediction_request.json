@@ -1,0 +1,38 @@
+{
+  "request_id": "example-request-001",
+  "model_version": "final_tuned_catboost_run22",
+  "inputs": {
+    "age": 16,
+    "gender": "1.0",
+    "CESD1": 2,
+    "CESD2": 2,
+    "CESD3": 2,
+    "CESD4": 2,
+    "CESD5": 2,
+    "CESD6": 2,
+    "weekday_internet_hours": 2.0,
+    "weekday_internet_sum": 2.0,
+    "weekend_internet_hours": 2.0,
+    "weekend_internet_sum": 2.0,
+    "weekly_internet_time": 2.0,
+    "RSES1": 2,
+    "RSES10": 2,
+    "RSES2": 2,
+    "RSES3": 2,
+    "RSES4": 2,
+    "RSES5": 2,
+    "RSES6": 2,
+    "RSES7": 2,
+    "RSES8": 2,
+    "RSES9": 2,
+    "sns_days_last_week": 5,
+    "sns_hours_last_30_days": 2.0,
+    "sns_use": 2.0,
+    "weekly_sns_time": 2.0
+  },
+  "notes": [
+    "This is a schema example only.",
+    "Values must be validated and coded using the same coding as the training dataset.",
+    "BSMAS items must not be included as model inputs."
+  ]
+}

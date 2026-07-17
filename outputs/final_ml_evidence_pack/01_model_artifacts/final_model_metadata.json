@@ -1,0 +1,19 @@
+{
+  "final_model": "CatBoostClassifier",
+  "model_label": "final_tuned_catboost_run22",
+  "feature_set": "combined_item_level_no_sums",
+  "feature_count": 38,
+  "training_strategy": "5:1 training-only undersampling",
+  "class_weight_mode": "sqrt_ratio_weight",
+  "iterations": 305,
+  "learning_rate": 0.03,
+  "depth": 4,
+  "l2_leaf_reg": 3,
+  "random_strength": 2.0,
+  "border_count": 128,
+  "primary_screening_threshold": 0.3,
+  "balanced_comparison_threshold": 0.42,
+  "target": "target_at_risk, defined from BSMAS total >= 19",
+  "leakage_control": "FB1 to FB6, bsmas_total and target_at_risk excluded from model inputs.",
+  "test_set_policy": "Test set used only after model selection was frozen."
+}

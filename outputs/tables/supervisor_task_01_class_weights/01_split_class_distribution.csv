@@ -1,0 +1,5 @@
+split,not_at_risk_0,at_risk_1,total_rows,at_risk_percentage
+train,3908,203,4111,4.94
+validation,976,51,1027,4.97
+test,1223,63,1286,4.9
+full_usable_dataset,6107,317,6424,4.93

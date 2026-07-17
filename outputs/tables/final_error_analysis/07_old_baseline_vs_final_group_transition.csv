@@ -1,0 +1,9 @@
+old_baseline_group,final_model_group,count
+false_negative,false_negative,19
+false_negative,true_positive,10
+false_positive,false_positive,173
+false_positive,true_negative,83
+true_negative,false_positive,92
+true_negative,true_negative,875
+true_positive,false_negative,6
+true_positive,true_positive,28

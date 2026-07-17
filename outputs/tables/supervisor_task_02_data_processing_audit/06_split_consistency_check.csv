@@ -1,0 +1,15 @@
+check,value,status,interpretation
+usable_rows_count,6424,info,Total number of usable rows before splitting.
+train_rows,4111,info,Number of training rows.
+validation_rows,1027,info,Number of validation rows.
+test_rows,1286,info,Number of test rows.
+split_total_matches_usable_rows,True,pass,"Train, validation, and test row counts should add up to the usable dataset row count."
+train_not_at_risk_count,3908,info,Number of class 0 cases in the train split.
+train_at_risk_count,203,info,Number of class 1 cases in the train split.
+train_at_risk_percentage,4.94,info,Percentage of at-risk cases in the train split.
+validation_not_at_risk_count,976,info,Number of class 0 cases in the validation split.
+validation_at_risk_count,51,info,Number of class 1 cases in the validation split.
+validation_at_risk_percentage,4.97,info,Percentage of at-risk cases in the validation split.
+test_not_at_risk_count,1223,info,Number of class 0 cases in the test split.
+test_at_risk_count,63,info,Number of class 1 cases in the test split.
+test_at_risk_percentage,4.9,info,Percentage of at-risk cases in the test split.

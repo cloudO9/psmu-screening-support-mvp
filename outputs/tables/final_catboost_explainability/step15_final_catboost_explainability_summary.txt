@@ -1,0 +1,56 @@
+STEP 15 FINAL CATBOOST EXPLAINABILITY SUMMARY
+
+Final model:
+catboost_undersample_not_at_risk_3_to_1_ratio_class_weight
+
+Purpose:
+This step explains the final CatBoost model using internal feature importance and SHAP values.
+
+Features used:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Top feature by CatBoost internal feature importance:
+- Weekly_SNS_time2
+
+Top feature by mean absolute SHAP value:
+- Weekly_SNS_time2
+
+SHAP global importance ranking:
+- Rank 1: Weekly_SNS_time2 | mean absolute SHAP=0.6185 | average direction=decreases_risk_on_average
+- Rank 2: CESD_sum | mean absolute SHAP=0.430012 | average direction=decreases_risk_on_average
+- Rank 3: RSES_sum | mean absolute SHAP=0.379308 | average direction=decreases_risk_on_average
+- Rank 4: Gender | mean absolute SHAP=0.035608 | average direction=decreases_risk_on_average
+- Rank 5: SNS_use | mean absolute SHAP=0.032909 | average direction=decreases_risk_on_average
+- Rank 6: C37_weekend_sum | mean absolute SHAP=0.032201 | average direction=decreases_risk_on_average
+- Rank 7: C37_weekday_sum | mean absolute SHAP=0.028479 | average direction=decreases_risk_on_average
+- Rank 8: Age | mean absolute SHAP=0.02816 | average direction=decreases_risk_on_average
+
+Feature direction notes:
+- C37_weekday_sum | numeric_spearman_correlation | higher_values_tend_to_increase_predicted_risk
+- C37_weekend_sum | numeric_spearman_correlation | higher_values_tend_to_decrease_predicted_risk
+- Weekly_SNS_time2 | numeric_spearman_correlation | higher_values_tend_to_increase_predicted_risk
+- SNS_use | numeric_spearman_correlation | higher_values_tend_to_decrease_predicted_risk
+- Age | numeric_spearman_correlation | higher_values_tend_to_increase_predicted_risk
+- Gender | categorical_mean_shap | Mean SHAP contribution for this Gender category.
+- Gender | categorical_mean_shap | Mean SHAP contribution for this Gender category.
+- RSES_sum | numeric_spearman_correlation | higher_values_tend_to_decrease_predicted_risk
+- CESD_sum | numeric_spearman_correlation | higher_values_tend_to_increase_predicted_risk
+
+Prediction group counts:
+- true_positive: 37
+- false_positive: 245
+- false_negative: 26
+- true_negative: 978
+
+Methodological note:
+Explainability was applied after final model selection. It was not used to tune the model on the test set.
+
+Tables saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\tables\final_catboost_explainability
+Figures saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\figures\final_catboost_explainability

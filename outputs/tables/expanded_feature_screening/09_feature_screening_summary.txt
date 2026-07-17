@@ -1,0 +1,33 @@
+Expanded feature screening summary
+==================================
+Training split path: /mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded_shared_splits/train.csv
+Candidate feature count: 68
+High-correlation pairs with absolute Spearman >= 0.85: 40
+
+Top 10 features by mutual information:
+- sns_x_cesd_sum: 0.027490
+- sns_ratio_x_cesd_sum: 0.020670
+- internet_time_x_cesd_sum: 0.019497
+- C38a_R: 0.016866
+- sns_hours_per_sns_day: 0.016158
+- C40a: 0.015517
+- sns_30day_avg_daily_hours: 0.015517
+- cesd_effort_concentration_mean: 0.014509
+- weekly_sns_40plus_flag: 0.013533
+- Weekly_Internet_time2: 0.013156
+
+Top 10 features by absolute Spearman association with target:
+- sns_x_cesd_sum: 0.197290
+- internet_time_x_cesd_sum: 0.193915
+- weekly_sns_40plus_flag: 0.177468
+- Weekly_SNS_time2: 0.165358
+- sns_hours_per_sns_day: 0.165303
+- weekly_sns_30plus_flag: 0.163099
+- Weekly_Internet_time2: 0.162020
+- C40a: 0.154295
+- sns_30day_avg_daily_hours: 0.154295
+- C38a_R: 0.153777
+
+Important design rule:
+Do not use BSMAS items, bsmas_total, or target_at_risk as model inputs.
+Do not blindly combine RSES_sum/CESD_sum with all individual scale items in the compact final model.

@@ -1,0 +1,10 @@
+{
+  "model_label": "final_tuned_catboost_run22",
+  "final_selected_model_file": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_catboost_model.cbm",
+  "final_selected_feature_list": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_feature_list.csv",
+  "primary_screening_threshold": 0.3,
+  "balanced_comparison_threshold": 0.42,
+  "primary_threshold_selection_rule": "Selected from validation operating-point analysis as the best practical high-recall screening point with validation recall >= 0.70.",
+  "balanced_threshold_selection_rule": "Selected from validation as max F1 with validation recall >= 0.60.",
+  "important_note": "The model was selected before final test evaluation. The primary screening threshold is lower than the balanced threshold because the system is intended to flag possible at-risk adolescents for human review, not to diagnose."
+}

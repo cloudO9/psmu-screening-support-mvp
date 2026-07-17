@@ -1,0 +1,9 @@
+feature,mean_absolute_shap_value,mean_signed_shap_value,general_direction,rank
+Weekly_SNS_time2,0.6185,-0.229985,decreases_risk_on_average,1
+CESD_sum,0.430012,-0.202967,decreases_risk_on_average,2
+RSES_sum,0.379308,-0.101737,decreases_risk_on_average,3
+Gender,0.035608,-0.00461,decreases_risk_on_average,4
+SNS_use,0.032909,-0.003286,decreases_risk_on_average,5
+C37_weekend_sum,0.032201,-0.00367,decreases_risk_on_average,6
+C37_weekday_sum,0.028479,-0.009765,decreases_risk_on_average,7
+Age,0.02816,-0.009821,decreases_risk_on_average,8

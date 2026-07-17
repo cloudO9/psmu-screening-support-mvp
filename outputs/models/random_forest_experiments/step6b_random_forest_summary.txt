@@ -1,0 +1,49 @@
+STEP 6B RANDOM FOREST EXPERIMENT SUMMARY
+
+Purpose:
+This experiment evaluates Random Forest using the final combined feature set and selected balancing strategies.
+
+Important methodological note:
+Only training and validation splits were used. The test split was not used.
+
+Final combined features used:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Best Random Forest experiment by recall >= 0.70 rule:
+- Experiment: random_forest_undersample_3_to_1_no_weight
+- Threshold: 0.26
+- Precision: 0.118421
+- Recall: 0.705882
+- F1-score: 0.202817
+
+Best Random Forest experiment by recall >= 0.65 rule:
+- Experiment: random_forest_undersample_3_to_1_ratio_weight
+- Threshold: 0.5
+- Precision: 0.125
+- Recall: 0.666667
+- F1-score: 0.210526
+
+Best Random Forest experiment by recall >= 0.60 rule:
+- Experiment: random_forest_undersample_3_to_1_ratio_weight
+- Threshold: 0.56
+- Precision: 0.147619
+- Recall: 0.607843
+- F1-score: 0.237548
+
+Best Random Forest experiment by validation PR-AUC:
+- Experiment: random_forest_undersample_5_to_1_no_weight
+- PR-AUC: 0.152712
+
+Best Random Forest experiment by validation ROC-AUC:
+- Experiment: random_forest_undersample_3_to_1_ratio_weight
+- ROC-AUC: 0.794399
+
+Next action:
+Compare CatBoost, XGBoost, and Random Forest validation results before deciding whether ensembling is worth testing.

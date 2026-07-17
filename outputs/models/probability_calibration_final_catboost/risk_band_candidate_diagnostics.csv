@@ -1,0 +1,10 @@
+banding_version,low_upper,medium_upper,risk_band,count,observed_at_risk_count,observed_at_risk_rate
+candidate_a,0.05,0.15,low,765,16,0.020915
+candidate_a,0.05,0.15,medium,458,30,0.065502
+candidate_a,0.05,0.15,high,63,17,0.269841
+candidate_b,0.1,0.2,low,1080,30,0.027778
+candidate_b,0.1,0.2,medium,144,16,0.111111
+candidate_b,0.1,0.2,high,62,17,0.274194
+candidate_c,0.1,0.3,low,1080,30,0.027778
+candidate_c,0.1,0.3,medium,190,27,0.142105
+candidate_c,0.1,0.3,high,16,6,0.375

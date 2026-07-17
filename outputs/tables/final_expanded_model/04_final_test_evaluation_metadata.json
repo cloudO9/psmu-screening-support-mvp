@@ -1,0 +1,11 @@
+{
+  "train_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\train.csv",
+  "validation_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\validation.csv",
+  "test_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\test.csv",
+  "feature_set_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\expanded_feature_screening\\07_feature_set_definitions_for_next_experiment.csv",
+  "final_selected_model_before_test": "final_tuned_catboost_run22",
+  "target_col": "target_at_risk",
+  "random_state": 42,
+  "min_recall_for_threshold": 0.6,
+  "test_set_role": "Final untouched evaluation only"
+}

@@ -1,0 +1,5 @@
+target_at_risk,class_label,Gender,count,class_total,percentage_within_class
+0.0,not_at_risk,1.0,2002,3908,51.2282
+0.0,not_at_risk,2.0,1906,3908,48.7718
+1.0,at_risk,1.0,79,203,38.9163
+1.0,at_risk,2.0,124,203,61.0837

@@ -1,0 +1,100 @@
+{
+  "train_path": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded_shared_splits/train.csv",
+  "candidate_feature_count": 68,
+  "high_corr_pair_count_abs_ge_0_85": 40,
+  "top_10_mi_features": [
+    {
+      "column_name": "sns_x_cesd_sum",
+      "mutual_information": 0.02749014450723397
+    },
+    {
+      "column_name": "sns_ratio_x_cesd_sum",
+      "mutual_information": 0.0206704118049037
+    },
+    {
+      "column_name": "internet_time_x_cesd_sum",
+      "mutual_information": 0.019496732327759725
+    },
+    {
+      "column_name": "C38a_R",
+      "mutual_information": 0.01686641417430597
+    },
+    {
+      "column_name": "sns_hours_per_sns_day",
+      "mutual_information": 0.016158153355468663
+    },
+    {
+      "column_name": "C40a",
+      "mutual_information": 0.01551700344565048
+    },
+    {
+      "column_name": "sns_30day_avg_daily_hours",
+      "mutual_information": 0.01551700344565048
+    },
+    {
+      "column_name": "cesd_effort_concentration_mean",
+      "mutual_information": 0.014509223769776147
+    },
+    {
+      "column_name": "weekly_sns_40plus_flag",
+      "mutual_information": 0.01353276916015541
+    },
+    {
+      "column_name": "Weekly_Internet_time2",
+      "mutual_information": 0.013156423150602725
+    }
+  ],
+  "top_10_abs_spearman_features": [
+    {
+      "column_name": "sns_x_cesd_sum",
+      "spearman_corr_with_target": 0.1972898627122852,
+      "abs_spearman_corr_with_target": 0.1972898627122852
+    },
+    {
+      "column_name": "internet_time_x_cesd_sum",
+      "spearman_corr_with_target": 0.19391492878569466,
+      "abs_spearman_corr_with_target": 0.19391492878569466
+    },
+    {
+      "column_name": "weekly_sns_40plus_flag",
+      "spearman_corr_with_target": 0.17746847940204408,
+      "abs_spearman_corr_with_target": 0.17746847940204408
+    },
+    {
+      "column_name": "Weekly_SNS_time2",
+      "spearman_corr_with_target": 0.16535753840444212,
+      "abs_spearman_corr_with_target": 0.16535753840444212
+    },
+    {
+      "column_name": "sns_hours_per_sns_day",
+      "spearman_corr_with_target": 0.16530341841712778,
+      "abs_spearman_corr_with_target": 0.16530341841712778
+    },
+    {
+      "column_name": "weekly_sns_30plus_flag",
+      "spearman_corr_with_target": 0.16309854655606768,
+      "abs_spearman_corr_with_target": 0.16309854655606768
+    },
+    {
+      "column_name": "Weekly_Internet_time2",
+      "spearman_corr_with_target": 0.1620198944095221,
+      "abs_spearman_corr_with_target": 0.1620198944095221
+    },
+    {
+      "column_name": "C40a",
+      "spearman_corr_with_target": 0.15429533164984868,
+      "abs_spearman_corr_with_target": 0.15429533164984868
+    },
+    {
+      "column_name": "sns_30day_avg_daily_hours",
+      "spearman_corr_with_target": 0.15429533164984868,
+      "abs_spearman_corr_with_target": 0.15429533164984868
+    },
+    {
+      "column_name": "C38a_R",
+      "spearman_corr_with_target": 0.15377734374183294,
+      "abs_spearman_corr_with_target": 0.15377734374183294
+    }
+  ],
+  "feature_set_count": 11
+}

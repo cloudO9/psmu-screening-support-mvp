@@ -1,0 +1,43 @@
+{
+    "feature_group": "psychosocial",
+    "model": "catboost",
+    "class_weighting": {
+        "negative_class_weight": 1.0,
+        "positive_class_weight": 19.251231527093594
+    },
+    "validation_metrics": {
+        "accuracy": 0.7166504381694255,
+        "precision": 0.10784313725490197,
+        "recall": 0.6470588235294118,
+        "f1_score": 0.18487394957983194,
+        "roc_auc": 0.73450056252009,
+        "confusion_matrix": [
+            [
+                703,
+                273
+            ],
+            [
+                18,
+                33
+            ]
+        ]
+    },
+    "test_metrics": {
+        "accuracy": 0.7317262830482115,
+        "precision": 0.10833333333333334,
+        "recall": 0.6190476190476191,
+        "f1_score": 0.18439716312056736,
+        "roc_auc": 0.7593739049176498,
+        "confusion_matrix": [
+            [
+                902,
+                321
+            ],
+            [
+                24,
+                39
+            ]
+        ]
+    },
+    "best_iteration": 6
+}

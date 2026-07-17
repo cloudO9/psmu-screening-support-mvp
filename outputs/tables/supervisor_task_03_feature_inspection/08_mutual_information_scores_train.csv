@@ -1,0 +1,9 @@
+feature,mutual_information_score,mutual_information_rank
+Weekly_SNS_time2,0.016504,1
+CESD_sum,0.015376,2
+RSES_sum,0.005144,3
+C37_weekday_sum,0.001629,4
+Gender,0.001433,5
+SNS_use,0.000416,6
+C37_weekend_sum,0.0,7
+Age,0.0,8

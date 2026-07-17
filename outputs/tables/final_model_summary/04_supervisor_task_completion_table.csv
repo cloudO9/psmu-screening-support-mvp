@@ -1,0 +1,12 @@
+supervisor_task,status,evidence
+Check class weights used,completed,Class-weight audit generated. CatBoost used ratio-based weights; final balancing model used positive class weight 3.0 after 3:1 undersampling.
+Check data points after balancing or augmentation,completed,Balancing count tables were generated for undersampling and oversampling strategies.
+Check CatBoost combined precision,completed,Final CatBoost precision was checked on validation and test sets.
+Try undersampling,completed,"Multiple not-at-risk undersampling ratios were tested, including 2:1, 3:1, 4:1, 5:1, and 6:1."
+Balance the dataset,completed,Sampling was applied only to the training set. Validation and test sets were kept unchanged.
+Try XGBoost,completed,XGBoost experiments were completed using the same combined features and selected balancing strategies.
+Try Random Forest,completed,Random Forest experiments were completed separately using the same combined features and selected balancing strategies.
+Try ensembling,completed,"Soft-voting ensemble was tested using CatBoost, XGBoost, and Random Forest probabilities."
+Data processing audit,completed,"Target creation, leakage, missing values, feature set, and split consistency were checked."
+Feature selection,completed,"Feature inspection, mutual information, CatBoost importance, permutation importance, and reduced feature-set experiments were completed."
+Probability calibration for app output,completed,Sigmoid and isotonic calibration were tested. Isotonic calibrated probabilities were selected for risk-band display.

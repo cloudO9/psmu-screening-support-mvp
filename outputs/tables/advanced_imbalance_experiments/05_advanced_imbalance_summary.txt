@@ -1,0 +1,21 @@
+Advanced imbalance experiments complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_experiments
+
+Files written:
+1. C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_experiments\01_advanced_imbalance_results_all.csv
+2. C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_experiments\02_advanced_imbalance_metrics_compact.csv
+3. C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_experiments\03_best_imbalance_model_by_feature_set.csv
+4. C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_experiments\04_advanced_imbalance_metadata.json
+
+Top validation runs:
+               feature_set_name                       model_name  feature_count  train_rows  train_positive  train_negative  threshold  precision   recall       f1  roc_auc   pr_auc    tn    fp   fn   tp  predicted_positive_count
+    combined_item_level_no_sums catboost_under_2to1_ratio_weight             38         609             203             406       0.61   0.182796 0.666667 0.286920 0.837130 0.275927 824.0 152.0 17.0 34.0                     186.0
+    combined_item_level_no_sums catboost_under_5to1_ratio_weight             38        1218             203            1015       0.51   0.191257 0.686275 0.299145 0.825920 0.266548 828.0 148.0 16.0 35.0                     183.0
+    combined_item_level_no_sums catboost_under_3to1_ratio_weight             38         812             203             609       0.57   0.187845 0.666667 0.293103 0.842474 0.222836 829.0 147.0 17.0 34.0                     181.0
+    combined_item_level_no_sums  catboost_over_to_3to1_no_weight             38        5211            1303            3908       0.31   0.210526 0.627451 0.315271 0.822605 0.218325 856.0 120.0 19.0 32.0                     152.0
+    combined_item_level_no_sums   catboost_original_ratio_weight             38        4111             203            3908       0.56   0.208054 0.607843 0.310000 0.816297 0.205384 858.0 118.0 20.0 31.0                     149.0
+combined_expanded_sums_no_items catboost_under_5to1_ratio_weight             25        1218             203            1015       0.52   0.156566 0.607843 0.248996 0.805197 0.160867 809.0 167.0 20.0 31.0                     198.0
+combined_expanded_sums_no_items catboost_under_2to1_ratio_weight             25         609             203             406       0.57   0.155660 0.647059 0.250951 0.792038 0.158878 797.0 179.0 18.0 33.0                     212.0
+combined_expanded_sums_no_items catboost_under_3to1_ratio_weight             25         812             203             609       0.54   0.155779 0.607843 0.248000 0.806182 0.156541 808.0 168.0 20.0 31.0                     199.0
+combined_expanded_sums_no_items   catboost_original_ratio_weight             25        4111             203            3908       0.48   0.157360 0.607843 0.250000 0.789929 0.145157 810.0 166.0 20.0 31.0                     197.0
+combined_expanded_sums_no_items  catboost_over_to_3to1_no_weight             25        5211            1303            3908       0.27   0.177143 0.607843 0.274336 0.783038 0.141751 832.0 144.0 20.0 31.0                     175.0

@@ -1,0 +1,5 @@
+prediction_result,count,mean_C37_weekday_sum,mean_C37_weekend_sum,mean_Weekly_SNS_time2,mean_SNS_use,mean_Age,mode_Gender,mean_RSES_sum,mean_CESD_sum
+true_positive,37,3.567568,2.567568,36.810811,0.972973,16.756757,2.0,21.124614,17.121627
+false_positive,245,3.746939,2.742857,38.993852,1.0,16.52459,2.0,22.825962,14.26471
+false_negative,26,3.615385,2.576923,17.409091,0.954545,16.807692,1.0,26.141803,12.45454
+true_negative,978,3.473306,2.598563,17.700647,0.962244,16.58709,1.0,28.82607,10.61133

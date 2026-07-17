@@ -1,0 +1,77 @@
+Subgroup fairness analysis complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\final_subgroup_fairness
+Figure folder: C:\FYP\psmu_v2\outputs\figures\final_subgroup_fairness
+
+Test subgroup metrics, compact:
+split subgroup_variable  subgroup_value  count  positive_count  prevalence  predicted_positive_count  predicted_positive_rate  precision  recall_sensitivity  specificity  false_positive_rate  false_negative_rate       f1       f2  roc_auc   pr_auc  tn  fp  fn  tp                       stability_note
+ test           overall         overall   1286              63    0.048989                       303                 0.235614   0.125413            0.603175     0.783320             0.216680             0.396825 0.207650 0.342342 0.773157 0.216295 958 265  25  38 sufficient_for_descriptive_reporting
+ test      gender_group             1.0    635              23    0.036220                       129                 0.203150   0.093023            0.521739     0.808824             0.191176             0.478261 0.157895 0.271493 0.730037 0.142280 495 117  11  12 sufficient_for_descriptive_reporting
+ test      gender_group             2.0    651              40    0.061444                       174                 0.267281   0.149425            0.650000     0.757774             0.242226             0.350000 0.242991 0.389222 0.793453 0.250643 463 148  14  26 sufficient_for_descriptive_reporting
+ test           overall         overall   1286              63    0.048989                       303                 0.235614   0.125413            0.603175     0.783320             0.216680             0.396825 0.207650 0.342342 0.773157 0.216295 958 265  25  38 sufficient_for_descriptive_reporting
+ test         age_group    age_14_to_15    101               5    0.049505                        19                 0.188119   0.157895            0.600000     0.833333             0.166667             0.400000 0.250000 0.384615 0.920833 0.405455  80  16   2   3  interpret_cautiously_small_subgroup
+ test         age_group age_16_or_above   1182              58    0.049069                       283                 0.239425   0.123675            0.603448     0.779359             0.220641             0.396552 0.205279 0.339806 0.757900 0.203533 876 248  23  35 sufficient_for_descriptive_reporting
+ test         age_group     age_missing      3               0    0.000000                         1                 0.333333   0.000000                 NaN     0.666667             0.333333                  NaN      NaN      NaN      NaN      NaN   2   1   0   0  interpret_cautiously_small_subgroup
+ test           overall         overall   1286              63    0.048989                       303                 0.235614   0.125413            0.603175     0.783320             0.216680             0.396825 0.207650 0.342342 0.773157 0.216295 958 265  25  38 sufficient_for_descriptive_reporting
+ test           overall         overall   1286              63    0.048989                       303                 0.235614   0.125413            0.603175     0.783320             0.216680             0.396825 0.207650 0.342342 0.773157 0.216295 958 265  25  38 sufficient_for_descriptive_reporting
+
+Metric gap summary, test:
+split subgroup_variable                  metric         max_subgroup  max_value         min_subgroup  min_value  absolute_gap  number_of_subgroups_compared
+ test         age_group                      f1         age_14_to_15   0.250000      age_16_or_above   0.205279      0.044721                             2
+ test         age_group                      f2         age_14_to_15   0.384615      age_16_or_above   0.339806      0.044810                             2
+ test         age_group     false_negative_rate         age_14_to_15   0.400000      age_16_or_above   0.396552      0.003448                             2
+ test         age_group     false_positive_rate          age_missing   0.333333         age_14_to_15   0.166667      0.166667                             3
+ test         age_group               precision         age_14_to_15   0.157895          age_missing   0.000000      0.157895                             3
+ test         age_group predicted_positive_rate          age_missing   0.333333         age_14_to_15   0.188119      0.145215                             3
+ test         age_group              prevalence         age_14_to_15   0.049505          age_missing   0.000000      0.049505                             3
+ test         age_group      recall_sensitivity      age_16_or_above   0.603448         age_14_to_15   0.600000      0.003448                             2
+ test         age_group             specificity         age_14_to_15   0.833333          age_missing   0.666667      0.166667                             3
+ test   age_single_year                      f1               age_19   0.428571               age_16   0.156863      0.271709                             5
+ test   age_single_year                      f2               age_19   0.652174               age_16   0.277778      0.374396                             5
+ test   age_single_year     false_negative_rate               age_17   0.434783               age_19   0.000000      0.434783                             5
+ test   age_single_year     false_positive_rate          age_missing   0.333333               age_21   0.000000      0.333333                             8
+ test   age_single_year               precision               age_19   0.272727               age_20   0.000000      0.272727                             7
+ test   age_single_year predicted_positive_rate               age_19   0.354839               age_21   0.000000      0.354839                             8
+ test   age_single_year              prevalence               age_19   0.096774               age_20   0.000000      0.096774                             8
+ test   age_single_year      recall_sensitivity               age_19   1.000000               age_17   0.565217      0.434783                             5
+ test   age_single_year             specificity               age_21   1.000000          age_missing   0.666667      0.333333                             8
+ test  gender_age_group                      f1    2.0__age_14_to_15   0.333333 1.0__age_16_or_above   0.164384      0.168950                             3
+ test  gender_age_group                      f2    2.0__age_14_to_15   0.454545 1.0__age_16_or_above   0.279070      0.175476                             3
+ test  gender_age_group     false_negative_rate 1.0__age_16_or_above   0.478261 2.0__age_16_or_above   0.342857      0.135404                             3
+ test  gender_age_group     false_positive_rate     2.0__age_missing   1.000000     1.0__age_missing   0.000000      1.000000                             6
+ test  gender_age_group               precision    2.0__age_14_to_15   0.230769    1.0__age_14_to_15   0.000000      0.230769                             5
+ test  gender_age_group predicted_positive_rate     2.0__age_missing   1.000000     1.0__age_missing   0.000000      1.000000                             6
+ test  gender_age_group              prevalence    2.0__age_14_to_15   0.092593    1.0__age_14_to_15   0.000000      0.092593                             6
+ test  gender_age_group      recall_sensitivity 2.0__age_16_or_above   0.657143 1.0__age_16_or_above   0.521739      0.135404                             3
+ test  gender_age_group             specificity     1.0__age_missing   1.000000     2.0__age_missing   0.000000      1.000000                             6
+ test      gender_group                      f1                  2.0   0.242991                  1.0   0.157895      0.085096                             2
+ test      gender_group                      f2                  2.0   0.389222                  1.0   0.271493      0.117728                             2
+ test      gender_group     false_negative_rate                  1.0   0.478261                  2.0   0.350000      0.128261                             2
+ test      gender_group     false_positive_rate                  2.0   0.242226                  1.0   0.191176      0.051049                             2
+ test      gender_group               precision                  2.0   0.149425                  1.0   0.093023      0.056402                             2
+ test      gender_group predicted_positive_rate                  2.0   0.267281                  1.0   0.203150      0.064131                             2
+ test      gender_group              prevalence                  2.0   0.061444                  1.0   0.036220      0.025223                             2
+ test      gender_group      recall_sensitivity                  2.0   0.650000                  1.0   0.521739      0.128261                             2
+ test      gender_group             specificity                  1.0   0.808824                  2.0   0.757774      0.051049                             2
+
+Low-count subgroup flags:
+     split subgroup_variable    subgroup_value  count  positive_count  negative_count                                                                 reason
+validation         age_group      age_14_to_15    103               6              97                                                positive_count_below_10
+validation   age_single_year            age_15    103               6              97                                                positive_count_below_10
+validation   age_single_year            age_18    104               5              99                                                positive_count_below_10
+validation   age_single_year            age_19     27               2              25                          total_count_below_30; positive_count_below_10
+validation   age_single_year            age_20      7               1               6 total_count_below_30; positive_count_below_10; negative_count_below_10
+validation   age_single_year            age_21      2               0               2 total_count_below_30; positive_count_below_10; negative_count_below_10
+validation   age_single_year            age_22      1               0               1 total_count_below_30; positive_count_below_10; negative_count_below_10
+validation  gender_age_group 1.0__age_14_to_15     47               3              44                                                positive_count_below_10
+validation  gender_age_group 2.0__age_14_to_15     56               3              53                                                positive_count_below_10
+      test         age_group      age_14_to_15    101               5              96                                                positive_count_below_10
+      test         age_group       age_missing      3               0               3 total_count_below_30; positive_count_below_10; negative_count_below_10
+      test   age_single_year            age_15    101               5              96                                                positive_count_below_10
+      test   age_single_year            age_19     31               3              28                                                positive_count_below_10
+      test   age_single_year            age_20      4               0               4 total_count_below_30; positive_count_below_10; negative_count_below_10
+      test   age_single_year            age_21      2               0               2 total_count_below_30; positive_count_below_10; negative_count_below_10
+      test   age_single_year       age_missing      3               0               3 total_count_below_30; positive_count_below_10; negative_count_below_10
+      test  gender_age_group 1.0__age_14_to_15     47               0              47                                                positive_count_below_10
+      test  gender_age_group  1.0__age_missing      2               0               2 total_count_below_30; positive_count_below_10; negative_count_below_10
+      test  gender_age_group 2.0__age_14_to_15     54               5              49                                                positive_count_below_10
+      test  gender_age_group  2.0__age_missing      1               0               1 total_count_below_30; positive_count_below_10; negative_count_below_10

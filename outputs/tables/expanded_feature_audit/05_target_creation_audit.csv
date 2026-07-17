@@ -1,0 +1,8 @@
+metric,value
+raw_rows,6664.0
+raw_columns,51.0
+rows_with_valid_bsmas_total,6424.0
+rows_missing_bsmas_total,240.0
+not_at_risk_count,6107.0
+at_risk_count,317.0
+at_risk_pct_usable,0.04934620174346202

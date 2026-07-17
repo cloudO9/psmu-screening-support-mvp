@@ -1,0 +1,9 @@
+feature,catboost_feature_importance,rank
+Weekly_SNS_time2,30.518086,1
+CESD_sum,26.380392,2
+RSES_sum,21.504877,3
+Age,5.556685,4
+C37_weekend_sum,4.83655,5
+Gender,4.355125,6
+SNS_use,3.536195,7
+C37_weekday_sum,3.312088,8

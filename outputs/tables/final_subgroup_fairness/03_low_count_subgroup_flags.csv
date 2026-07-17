@@ -1,0 +1,21 @@
+split,subgroup_variable,subgroup_value,count,positive_count,negative_count,reason
+validation,age_group,age_14_to_15,103,6,97,positive_count_below_10
+validation,age_single_year,age_15,103,6,97,positive_count_below_10
+validation,age_single_year,age_18,104,5,99,positive_count_below_10
+validation,age_single_year,age_19,27,2,25,total_count_below_30; positive_count_below_10
+validation,age_single_year,age_20,7,1,6,total_count_below_30; positive_count_below_10; negative_count_below_10
+validation,age_single_year,age_21,2,0,2,total_count_below_30; positive_count_below_10; negative_count_below_10
+validation,age_single_year,age_22,1,0,1,total_count_below_30; positive_count_below_10; negative_count_below_10
+validation,gender_age_group,1.0__age_14_to_15,47,3,44,positive_count_below_10
+validation,gender_age_group,2.0__age_14_to_15,56,3,53,positive_count_below_10
+test,age_group,age_14_to_15,101,5,96,positive_count_below_10
+test,age_group,age_missing,3,0,3,total_count_below_30; positive_count_below_10; negative_count_below_10
+test,age_single_year,age_15,101,5,96,positive_count_below_10
+test,age_single_year,age_19,31,3,28,positive_count_below_10
+test,age_single_year,age_20,4,0,4,total_count_below_30; positive_count_below_10; negative_count_below_10
+test,age_single_year,age_21,2,0,2,total_count_below_30; positive_count_below_10; negative_count_below_10
+test,age_single_year,age_missing,3,0,3,total_count_below_30; positive_count_below_10; negative_count_below_10
+test,gender_age_group,1.0__age_14_to_15,47,0,47,positive_count_below_10
+test,gender_age_group,1.0__age_missing,2,0,2,total_count_below_30; positive_count_below_10; negative_count_below_10
+test,gender_age_group,2.0__age_14_to_15,54,5,49,positive_count_below_10
+test,gender_age_group,2.0__age_missing,1,0,1,total_count_below_30; positive_count_below_10; negative_count_below_10

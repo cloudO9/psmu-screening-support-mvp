@@ -1,0 +1,12 @@
+{
+  "train_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\train.csv",
+  "validation_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\validation.csv",
+  "feature_set_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\expanded_feature_screening\\07_feature_set_definitions_for_next_experiment.csv",
+  "feature_set_name": "combined_item_level_no_sums",
+  "target_col": "target_at_risk",
+  "random_state": 42,
+  "max_configs": 60,
+  "min_recall_for_threshold": 0.6,
+  "test_set_used": false,
+  "selection_rule": "primary PR-AUC, then F1, then recall, then precision"
+}

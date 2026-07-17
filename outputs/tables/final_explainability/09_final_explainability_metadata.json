@@ -1,0 +1,29 @@
+{
+  "model_label": "final_tuned_catboost_run22",
+  "model_path": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_catboost_model.cbm",
+  "feature_list_path": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_feature_list.csv",
+  "test_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_selected_model_artifacts\\05_test_predictions_final_calibrated_sigmoid.csv",
+  "target_col": "target_at_risk",
+  "feature_count": 38,
+  "cat_features": [
+    "Gender"
+  ],
+  "explainability_scope": [
+    "CatBoost PredictionValuesChange importance",
+    "CatBoost LossFunctionChange importance",
+    "SHAP global importance on test set",
+    "SHAP direction summary",
+    "SHAP top features by confusion group",
+    "Local top SHAP contributors per test row"
+  ],
+  "outputs": {
+    "prediction_values_change_importance": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\01_prediction_values_change_importance.csv",
+    "loss_function_change_importance": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\02_loss_function_change_importance.csv",
+    "global_shap_importance_test": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\03_global_shap_importance_test.csv",
+    "shap_direction_summary_test": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\04_shap_direction_summary_test.csv",
+    "group_shap_top_features_test": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\05_group_shap_top_features_test.csv",
+    "local_top_shap_contributors_test": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\06_local_top_shap_contributors_test.csv",
+    "shap_values_top20_test_wide": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\07_shap_values_top20_test_wide.csv",
+    "test_predictions_with_explainability_groups": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\08_test_predictions_with_explainability_groups.csv"
+  }
+}

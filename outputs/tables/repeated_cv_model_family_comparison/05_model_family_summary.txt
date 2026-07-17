@@ -1,0 +1,11 @@
+Repeated CV model-family comparison complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\repeated_cv_model_family_comparison
+
+Compact ranking:
+                        candidate_name            feature_set_name  feature_count  fold_count  pr_auc_mean  pr_auc_std  roc_auc_mean  roc_auc_std  precision_mean  precision_std  recall_mean  recall_std  f1_mean   f1_std    fp_mean   fn_mean   tp_mean  threshold_mean
+                    catboost_under5to1 combined_item_level_no_sums             38          15     0.218158    0.042371      0.810119     0.029664        0.173339       0.024885     0.631425    0.031518 0.271017 0.031254 156.866667 18.733333 32.066667        0.520000
+hist_gradient_boosting_balanced_weight combined_item_level_no_sums             38          15     0.205657    0.047183      0.795829     0.028601        0.161670       0.023179     0.644288    0.044713 0.257201 0.029016 175.066667 18.066667 32.733333        0.366000
+                 extra_trees_under5to1 combined_item_level_no_sums             38          15     0.205313    0.036162      0.808411     0.022291        0.157240       0.022494     0.637882    0.045445 0.251265 0.028961 178.200000 18.400000 32.400000        0.527333
+                     xgboost_under5to1 combined_item_level_no_sums             38          15     0.203975    0.041282      0.803460     0.027411        0.164029       0.026162     0.620758    0.020929 0.258400 0.032006 165.266667 19.266667 31.533333        0.477333
+               random_forest_under5to1 combined_item_level_no_sums             38          15     0.201051    0.032785      0.813027     0.021918        0.165804       0.018708     0.624575    0.028490 0.261213 0.022751 162.933333 19.066667 31.733333        0.492667
+          logistic_regression_balanced combined_item_level_no_sums             38          15     0.192688    0.021291      0.792230     0.022602        0.151551       0.027836     0.636497    0.043618 0.243077 0.034835 189.333333 18.466667 32.333333        0.594667

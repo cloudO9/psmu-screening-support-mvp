@@ -1,0 +1,17 @@
+column_name,is_target_related,used_in_combined_features,status,interpretation
+FB1,True,False,pass,Target-related columns must not be used as input features.
+FB2,True,False,pass,Target-related columns must not be used as input features.
+FB3,True,False,pass,Target-related columns must not be used as input features.
+FB4,True,False,pass,Target-related columns must not be used as input features.
+FB5,True,False,pass,Target-related columns must not be used as input features.
+FB6,True,False,pass,Target-related columns must not be used as input features.
+bsmas_total,True,False,pass,Target-related columns must not be used as input features.
+target_at_risk,True,False,pass,Target-related columns must not be used as input features.
+C37_weekday_sum,False,True,pass,This column is part of the combined feature set.
+C37_weekend_sum,False,True,pass,This column is part of the combined feature set.
+Weekly_SNS_time2,False,True,pass,This column is part of the combined feature set.
+SNS_use,False,True,pass,This column is part of the combined feature set.
+Age,False,True,pass,This column is part of the combined feature set.
+Gender,False,True,pass,This column is part of the combined feature set.
+RSES_sum,False,True,pass,This column is part of the combined feature set.
+CESD_sum,False,True,pass,This column is part of the combined feature set.

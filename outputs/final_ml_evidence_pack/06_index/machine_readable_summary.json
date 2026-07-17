@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-06-15T16:03:07.785073",
+  "project_root": "C:\\FYP\\psmu_v2",
+  "evidence_pack_folder": "C:\\FYP\\psmu_v2\\outputs\\final_ml_evidence_pack",
+  "final_model": "final_tuned_catboost_run22",
+  "feature_set": "combined_item_level_no_sums",
+  "feature_count": 38,
+  "primary_screening_threshold": 0.3,
+  "balanced_comparison_threshold": 0.42,
+  "calibration_method": "sigmoid",
+  "copied_file_count": 32,
+  "missing_required_count": 0,
+  "missing_optional_count": 0,
+  "remaining_work": [
+    "Frontend implementation",
+    "Backend API implementation",
+    "Questionnaire wording and codebook review",
+    "Engineered feature formula verification for deployment",
+    "UI integration",
+    "Deployment testing"
+  ]
+}

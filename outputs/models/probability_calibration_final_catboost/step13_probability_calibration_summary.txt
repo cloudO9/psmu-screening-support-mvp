@@ -1,0 +1,34 @@
+STEP 13 PROBABILITY CALIBRATION SUMMARY
+
+Purpose:
+This step evaluates whether probability calibration improves the reliability of the final CatBoost probability output.
+
+Methodological note:
+Calibration models were fitted using validation probabilities and validation labels. The test set was used only for evaluation.
+
+Final CatBoost model being calibrated:
+catboost_undersample_not_at_risk_3_to_1_ratio_class_weight
+
+Best probability-quality method on validation:
+- Method: isotonic
+- Validation Brier score: 0.043496
+- Validation expected calibration error: 0.0
+- Validation log loss: 0.162992
+
+Best screening method on validation:
+- Method: isotonic
+- Threshold: 0.09
+- Precision: 0.141079
+- Recall: 0.666667
+- F1-score: 0.232877
+
+Current final CatBoost reference test result:
+- Threshold: 0.56
+- Precision: 0.1312056737588652
+- Recall: 0.5873015873015873
+- F1-score: 0.2144927536231884
+- ROC-AUC: 0.7523394203688563
+- PR-AUC: 0.180987108200939
+
+Recommendation:
+Use calibration mainly for probability interpretation and app risk-band design. Do not replace the final classifier unless calibrated results clearly improve screening performance without reducing recall unacceptably.

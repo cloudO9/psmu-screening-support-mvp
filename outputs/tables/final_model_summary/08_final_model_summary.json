@@ -1,0 +1,48 @@
+{
+    "final_model_name": "CatBoost",
+    "final_model_version": "catboost_undersample_not_at_risk_3_to_1_ratio_class_weight",
+    "final_features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+    ],
+    "classification_threshold": 0.56,
+    "risk_bands": [
+        {
+            "risk_band": "Low risk",
+            "calibrated_probability_rule": "isotonic_probability < 0.10",
+            "interpretation": "The student shows a lower estimated risk profile based on the model probability."
+        },
+        {
+            "risk_band": "Medium risk",
+            "calibrated_probability_rule": "0.10 <= isotonic_probability < 0.20",
+            "interpretation": "The student shows some indicators associated with at-risk cases."
+        },
+        {
+            "risk_band": "High risk",
+            "calibrated_probability_rule": "isotonic_probability >= 0.20",
+            "interpretation": "The student shows a higher estimated risk profile and may require closer attention."
+        }
+    ],
+    "final_test_result": {
+        "model_version": "catboost_undersample_not_at_risk_3_to_1_ratio_class_weight",
+        "threshold": 0.56,
+        "accuracy": 0.7892690513219285,
+        "precision": 0.1312056737588652,
+        "recall": 0.5873015873015873,
+        "f1_score": 0.2144927536231884,
+        "true_negatives": 978,
+        "false_positives": 245,
+        "false_negatives": 26,
+        "true_positives": 37,
+        "predicted_at_risk": 282.0,
+        "actual_at_risk": 63.0,
+        "roc_auc": 0.7523394203688563,
+        "average_precision_pr_auc": 0.180987108200939
+    }
+}

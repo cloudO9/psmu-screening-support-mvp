@@ -1,0 +1,14 @@
+{
+  "calibration_method": "sigmoid",
+  "calibration_method_selection_data": "validation_only_repeated_stratified_cross_validation",
+  "calibration_method_selection_folds": 5,
+  "calibration_method_selection_repeats": 20,
+  "primary_selection_metric": "mean_log_loss",
+  "calibration_training_split": "full_validation_after_method_selection",
+  "final_test_role": "evaluation_only_after_method_selection",
+  "input_probability": "raw_catboost_probability",
+  "formula": "1 / (1 + exp(-(intercept + coefficient * raw_probability)))",
+  "intercept": -4.062333318667304,
+  "coefficient": 3.814860398191891,
+  "positive_class_index": 1
+}

@@ -1,0 +1,707 @@
+{
+  "train_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\train.csv",
+  "validation_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\validation.csv",
+  "feature_sets_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\expanded_feature_screening\\07_feature_set_definitions_for_next_experiment.csv",
+  "test_set_used": false,
+  "random_state": 42,
+  "catboost_imbalance_method": {
+    "training_only_undersampling_majority_to_minority_ratio": 3,
+    "positive_class_weight_after_sampling": 3.0
+  },
+  "threshold_selection": {
+    "recall_floor": 0.6,
+    "primary_rule": "maximise F2 among thresholds meeting the recall floor; otherwise maximise F2 overall"
+  },
+  "model_metadata": [
+    {
+      "feature_set_name": "current_8_baseline",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "current_8_baseline",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "time_use_current_only",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "time_use_current_only",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "time_use_expanded_clean",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "time_use_expanded_clean",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "time_use_raw_daily_plus_clean",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "C37.1",
+        "C37.2",
+        "C37.3",
+        "C37.4",
+        "C37.5",
+        "C37.6",
+        "C37.7",
+        "C37.8"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "time_use_raw_daily_plus_clean",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "C37.1",
+        "C37.2",
+        "C37.3",
+        "C37.4",
+        "C37.5",
+        "C37.6",
+        "C37.7",
+        "C37.8"
+      ],
+      "categorical_features": [],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_sums_only",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_sums_only",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_items_only",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "Age",
+        "Gender",
+        "RSES1",
+        "RSES2",
+        "RSES3",
+        "RSES4",
+        "RSES5",
+        "RSES6",
+        "RSES7",
+        "RSES8",
+        "RSES9",
+        "RSES10",
+        "CESD1",
+        "CESD2",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "CESD6"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_items_only",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "Age",
+        "Gender",
+        "RSES1",
+        "RSES2",
+        "RSES3",
+        "RSES4",
+        "RSES5",
+        "RSES6",
+        "RSES7",
+        "RSES8",
+        "RSES9",
+        "RSES10",
+        "CESD1",
+        "CESD2",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "CESD6"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_selected_items",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "Age",
+        "Gender",
+        "CESD6",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "RSES6",
+        "CESD2",
+        "RSES7",
+        "RSES1"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "psychosocial_selected_items",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "Age",
+        "Gender",
+        "CESD6",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "RSES6",
+        "CESD2",
+        "RSES7",
+        "RSES1"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "combined_expanded_sums_no_items",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum",
+        "weekend_ratio_x_cesd_sum",
+        "internet_time_x_cesd_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "combined_expanded_sums_no_items",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum",
+        "weekend_ratio_x_cesd_sum",
+        "internet_time_x_cesd_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "combined_item_level_no_sums",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "Age",
+        "Gender",
+        "RSES1",
+        "RSES2",
+        "RSES3",
+        "RSES4",
+        "RSES5",
+        "RSES6",
+        "RSES7",
+        "RSES8",
+        "RSES9",
+        "RSES10",
+        "CESD1",
+        "CESD2",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "CESD6",
+        "rses_positive_statement_mean_raw",
+        "rses_negative_statement_mean_raw",
+        "cesd_affective_mean",
+        "cesd_effort_concentration_mean"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "combined_item_level_no_sums",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "Age",
+        "Gender",
+        "RSES1",
+        "RSES2",
+        "RSES3",
+        "RSES4",
+        "RSES5",
+        "RSES6",
+        "RSES7",
+        "RSES8",
+        "RSES9",
+        "RSES10",
+        "CESD1",
+        "CESD2",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "CESD6",
+        "rses_positive_statement_mean_raw",
+        "rses_negative_statement_mean_raw",
+        "cesd_affective_mean",
+        "cesd_effort_concentration_mean"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "combined_compact_engineered",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "Age",
+        "Gender",
+        "Weekly_SNS_time2",
+        "Weekly_Internet_time2",
+        "SNS_use",
+        "C39a",
+        "C40a",
+        "weekend_heavy_ratio",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "combined_compact_engineered",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "Age",
+        "Gender",
+        "Weekly_SNS_time2",
+        "Weekly_Internet_time2",
+        "SNS_use",
+        "C39a",
+        "C40a",
+        "weekend_heavy_ratio",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    },
+    {
+      "feature_set_name": "combined_compact_engineered_plus_missingness",
+      "model_name": "catboost_3to1_under_ratio_weight",
+      "features": [
+        "Age",
+        "Gender",
+        "Weekly_SNS_time2",
+        "Weekly_Internet_time2",
+        "SNS_use",
+        "C39a",
+        "C40a",
+        "weekend_heavy_ratio",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum",
+        "Age_missing",
+        "C38a_R_missing",
+        "C38b_R_missing",
+        "C39a_missing",
+        "C40a_missing",
+        "Weekly_Internet_time2_missing",
+        "Weekly_SNS_time2_missing",
+        "RSES_sum_missing",
+        "CESD_sum_missing"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "original_negative_count": 3908,
+        "original_positive_count": 203,
+        "sampled_negative_count": 609,
+        "sampled_positive_count": 203,
+        "sampled_majority_to_minority_ratio": 3.0
+      }
+    },
+    {
+      "feature_set_name": "combined_compact_engineered_plus_missingness",
+      "model_name": "logistic_regression_balanced",
+      "features": [
+        "Age",
+        "Gender",
+        "Weekly_SNS_time2",
+        "Weekly_Internet_time2",
+        "SNS_use",
+        "C39a",
+        "C40a",
+        "weekend_heavy_ratio",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "RSES_sum",
+        "CESD_sum",
+        "sns_x_cesd_sum",
+        "sns_x_rses_sum",
+        "sns_ratio_x_cesd_sum",
+        "Age_missing",
+        "C38a_R_missing",
+        "C38b_R_missing",
+        "C39a_missing",
+        "C40a_missing",
+        "Weekly_Internet_time2_missing",
+        "Weekly_SNS_time2_missing",
+        "RSES_sum_missing",
+        "CESD_sum_missing"
+      ],
+      "categorical_features": [
+        "Gender"
+      ],
+      "training_metadata": {
+        "training_negative_count": 3908,
+        "training_positive_count": 203,
+        "class_handling": "class_weight_balanced_no_sampling"
+      }
+    }
+  ]
+}

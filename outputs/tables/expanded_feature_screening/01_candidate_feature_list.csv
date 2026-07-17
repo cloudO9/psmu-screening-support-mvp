@@ -1,0 +1,69 @@
+column_name,feature_group,model_role,note
+CESD1,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+CESD2,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+CESD3,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+CESD4,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+CESD5,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+CESD6,CESD_item_level,candidate_input,Individual CESD item. Test separately from CESD_sum.
+RSES1,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES10,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES2,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES3,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES4,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES5,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES6,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES7,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES8,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+RSES9,RSES_item_level,candidate_input,Individual RSES item. Test separately from RSES_sum.
+Age,current_8_baseline,candidate_input,Current 8-feature baseline input.
+C37_weekday_sum,current_8_baseline,candidate_input,Current 8-feature baseline input.
+C37_weekend_sum,current_8_baseline,candidate_input,Current 8-feature baseline input.
+CESD_sum,current_8_baseline,candidate_input,Current 8-feature baseline input.
+Gender,current_8_baseline,candidate_input,Current 8-feature baseline input.
+RSES_sum,current_8_baseline,candidate_input,Current 8-feature baseline input.
+SNS_use,current_8_baseline,candidate_input,Current 8-feature baseline input.
+Weekly_SNS_time2,current_8_baseline,candidate_input,Current 8-feature baseline input.
+internet_time_x_cesd_sum,engineered_interaction,candidate_input,Domain interaction feature linking use patterns with psychosocial indicators.
+sns_ratio_x_cesd_sum,engineered_interaction,candidate_input,Domain interaction feature linking use patterns with psychosocial indicators.
+sns_x_cesd_sum,engineered_interaction,candidate_input,Domain interaction feature linking use patterns with psychosocial indicators.
+sns_x_rses_sum,engineered_interaction,candidate_input,Domain interaction feature linking use patterns with psychosocial indicators.
+weekend_ratio_x_cesd_sum,engineered_interaction,candidate_input,Domain interaction feature linking use patterns with psychosocial indicators.
+cesd_affective_mean,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+cesd_effort_concentration_mean,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+cesd_item_mean_raw,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+rses_item_mean_raw,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+rses_negative_statement_mean_raw,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+rses_positive_statement_mean_raw,engineered_psychosocial,candidate_input,Engineered non-target psychosocial summary.
+internet_total_days,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+internet_weekly_from_components,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+sns_30day_avg_daily_hours,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+sns_hours_per_sns_day,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekday_weekend_day_gap,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekend_heavy_ratio,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekend_minus_weekday_hours,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekly_sns_30plus_flag,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekly_sns_40plus_flag,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+weekly_sns_to_internet_ratio,engineered_time_use,candidate_input,Engineered non-target time-use feature.
+C38a_R,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+C38b_R,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+C39a,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+C40a,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+Internet_use,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+Weekly_Internet_time2,expanded_time_use,candidate_input,Expanded time or internet-use candidate.
+C37.1,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.2,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.3,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.4,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.5,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.6,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.7,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+C37.8,raw_daily_time_use,candidate_input,Raw daily internet-use detail. Test separately from aggregate sums.
+Age_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+C38a_R_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+C38b_R_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+C39a_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+C40a_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+CESD_sum_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+RSES_sum_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+Weekly_Internet_time2_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.
+Weekly_SNS_time2_missing,missingness_indicator,optional_candidate_input,Missingness indicator for sensitivity testing.

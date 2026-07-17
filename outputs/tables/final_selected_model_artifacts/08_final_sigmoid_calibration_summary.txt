@@ -1,0 +1,21 @@
+Final sigmoid calibration artefacts regenerated with validation-only method selection.
+Selected method: sigmoid
+Selection design: repeated stratified 5-fold CV, 20 repeats, validation predictions only
+Primary selection metric: mean_log_loss
+Final test role: evaluation only after selection
+
+Validation-only method-selection summary:
+calibration_method  mean_brier_score  std_brier_score  mean_log_loss  std_log_loss  mean_ece_10_bins  std_ece_10_bins  selected                         selection_data primary_selection_metric
+          isotonic          0.042182         0.003950       0.174474      0.044441          0.020855         0.010398     False validation_only_repeated_stratified_cv            mean_log_loss
+           sigmoid          0.042585         0.002251       0.164815      0.010524          0.021478         0.009985      True validation_only_repeated_stratified_cv            mean_log_loss
+      uncalibrated          0.084602         0.008606       0.287712      0.020891          0.160164         0.012287     False validation_only_repeated_stratified_cv            mean_log_loss
+
+Active calibration metrics:
+               model_label      split                  evaluation_role calibration_method  brier_score  log_loss  ece_10_bins  roc_auc   pr_auc  mean_probability  min_probability  max_probability  actual_positive_rate
+final_tuned_catboost_run22 validation     out_of_fold_method_selection       uncalibrated     0.084601  0.287711     0.159626 0.830902 0.275255          0.209072         0.006616         0.964007              0.049659
+final_tuned_catboost_run22 validation     out_of_fold_method_selection            sigmoid     0.042574  0.164767     0.016567 0.827367 0.266490          0.049704         0.018717         0.370540              0.049659
+final_tuned_catboost_run22 validation     out_of_fold_method_selection           isotonic     0.041884  0.167446     0.005934 0.800486 0.235488          0.050045         0.000001         0.999999              0.049659
+final_tuned_catboost_run22       test final_evaluation_after_selection       uncalibrated     0.083321  0.289903     0.152746 0.773157 0.216295          0.201735         0.007731         0.929082              0.048989
+final_tuned_catboost_run22       test final_evaluation_after_selection            sigmoid     0.042882  0.169774     0.006593 0.773157 0.216295          0.047145         0.017415         0.373317              0.048989
+
+Risk-band limitation: retained descriptive bands are not claimed as independently selected or clinically validated.

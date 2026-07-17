@@ -1,0 +1,4 @@
+model,weight_method,class_0_weight,class_1_weight,formula,interpretation
+CatBoost,manual ratio-based class weights,1.0,19.251232,class_1_weight = not_at_risk_train_count / at_risk_train_count,Each at-risk training example was treated as about 19.25 times more important than each not-at-risk example.
+Logistic Regression,class_weight='balanced',0.525972,10.125616,weight = total_train_rows / (number_of_classes * class_count),The minority at-risk class was automatically given higher weight by scikit-learn.
+TabM,BCEWithLogitsLoss pos_weight,1.0,19.251232,pos_weight = not_at_risk_train_count / at_risk_train_count,The loss function penalised mistakes on at-risk cases about 19.25 times more strongly.

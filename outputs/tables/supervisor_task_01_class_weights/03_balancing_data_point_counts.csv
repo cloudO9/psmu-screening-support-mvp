@@ -1,0 +1,9 @@
+method,not_at_risk_0_after,at_risk_1_after,total_rows_after,majority_rows_removed,minority_rows_added,explanation
+original_training_data,3908,203,4111,0,0,No balancing applied.
+undersample_not_at_risk_1_to_1,203,203,406,3705,0,Keep all at-risk rows and reduce not-at-risk rows to a 1:1 ratio.
+undersample_not_at_risk_2_to_1,406,203,609,3502,0,Keep all at-risk rows and reduce not-at-risk rows to a 2:1 ratio.
+undersample_not_at_risk_3_to_1,609,203,812,3299,0,Keep all at-risk rows and reduce not-at-risk rows to a 3:1 ratio.
+undersample_not_at_risk_5_to_1,1015,203,1218,2893,0,Keep all at-risk rows and reduce not-at-risk rows to a 5:1 ratio.
+oversample_at_risk_to_1_to_1,3908,3908,7816,0,3705,Keep all not-at-risk rows and increase at-risk rows until the ratio is 1:1.
+oversample_at_risk_to_2_to_1,3908,1954,5862,0,1751,Keep all not-at-risk rows and increase at-risk rows until the ratio is 2:1.
+oversample_at_risk_to_3_to_1,3908,1303,5211,0,1100,Keep all not-at-risk rows and increase at-risk rows until the ratio is 3:1.

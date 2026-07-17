@@ -1,0 +1,38 @@
+{
+    "screening_threshold": {
+        "accuracy": 0.7589424572317263,
+        "precision": 0.10289389067524116,
+        "recall": 0.5079365079365079,
+        "f1_score": 0.1711229946524064,
+        "roc_auc": 0.7369531077625926,
+        "confusion_matrix": [
+            [
+                944,
+                279
+            ],
+            [
+                31,
+                32
+            ]
+        ],
+        "chosen_threshold": 0.55
+    },
+    "best_f1_threshold": {
+        "accuracy": 0.9105754276827371,
+        "precision": 0.22340425531914893,
+        "recall": 0.3333333333333333,
+        "f1_score": 0.267515923566879,
+        "roc_auc": 0.7369531077625926,
+        "confusion_matrix": [
+            [
+                1150,
+                73
+            ],
+            [
+                42,
+                21
+            ]
+        ],
+        "chosen_threshold": 0.74
+    }
+}

@@ -1,0 +1,31 @@
+STEP 7 MODEL VALIDATION COMPARISON SUMMARY
+
+Purpose:
+This comparison combines validation results from CatBoost, XGBoost, and Random Forest.
+
+Important methodological note:
+This comparison uses validation results only. The test set is still not used.
+
+Selection rule:
+Models are ranked using the recall >= 0.65 screening rule, prioritising F1-score, then precision, then PR-AUC, then ROC-AUC.
+
+Best validation model:
+- Model: CatBoost
+- Experiment: undersample_not_at_risk_3_to_1_ratio_class_weight
+- Threshold: 0.56
+- Precision: 0.137097
+- Recall: 0.666667
+- F1-score: 0.227425
+- ROC-AUC: 0.797885
+- PR-AUC: 0.162053
+
+Best model from each family:
+- CatBoost: undersample_not_at_risk_3_to_1_ratio_class_weight | threshold=0.56, precision=0.137097, recall=0.666667, F1=0.227425, PR-AUC=0.162053
+- XGBoost: xgboost_undersample_5_to_1_no_weight | threshold=0.19, precision=0.128302, recall=0.666667, F1=0.21519, PR-AUC=0.135085
+- Random Forest: random_forest_undersample_3_to_1_ratio_weight | threshold=0.5, precision=0.125, recall=0.666667, F1=0.210526, PR-AUC=0.151257
+
+Interpretation:
+If CatBoost remains the highest-ranked model, it should remain the main candidate before any ensemble experiment.
+Ensembling should only be tested if it has a clear validation-stage justification.
+
+Tables saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\tables\supervisor_task_07_model_validation_comparison

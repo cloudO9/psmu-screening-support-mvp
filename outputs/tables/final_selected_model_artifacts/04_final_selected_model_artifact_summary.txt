@@ -1,0 +1,18 @@
+Final selected model threshold artefacts created.
+Final model folder: C:\FYP\psmu_v2\outputs\models\final_selected_model
+Final artefact folder: C:\FYP\psmu_v2\outputs\tables\final_selected_model_artifacts
+
+Files created:
+1. C:\FYP\psmu_v2\outputs\tables\final_selected_model_artifacts\01_final_selected_threshold_metrics.csv
+2. C:\FYP\psmu_v2\outputs\tables\final_selected_model_artifacts\02_validation_predictions_with_final_thresholds.csv
+3. C:\FYP\psmu_v2\outputs\tables\final_selected_model_artifacts\03_test_predictions_with_final_thresholds.csv
+4. C:\FYP\psmu_v2\outputs\models\final_selected_model\final_threshold_config.json
+5. C:\FYP\psmu_v2\outputs\models\final_selected_model\final_model_metadata.json
+6. C:\FYP\psmu_v2\outputs\notes\final_screening_threshold_decision.md
+
+Threshold metrics:
+               model_label      split                threshold_type  threshold  accuracy  precision   recall       f1       f2  roc_auc   pr_auc   tn  fp  fn  tp  predicted_positive_count  actual_positive_count  actual_negative_count
+final_tuned_catboost_run22 validation   primary_screening_threshold       0.30  0.780915   0.149194 0.725490 0.247492 0.409292 0.830902 0.275255  765 211  14  37                       248                     51                    976
+final_tuned_catboost_run22       test   primary_screening_threshold       0.30  0.774495   0.125413 0.603175 0.207650 0.342342 0.773157 0.216295  958 265  25  38                       303                     63                   1223
+final_tuned_catboost_run22 validation balanced_comparison_threshold       0.42  0.860759   0.205128 0.627451 0.309179 0.444444 0.830902 0.275255  852 124  19  32                       156                     51                    976
+final_tuned_catboost_run22       test balanced_comparison_threshold       0.42  0.869362   0.181818 0.476190 0.263158 0.359712 0.773157 0.216295 1088 135  33  30                       165                     63                   1223

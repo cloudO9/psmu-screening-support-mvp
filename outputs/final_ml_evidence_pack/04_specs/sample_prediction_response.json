@@ -1,0 +1,13 @@
+{
+  "request_id": "example-request-001",
+  "model_version": "final_tuned_catboost_run22",
+  "raw_model_probability": 0.34,
+  "screening_threshold": 0.3,
+  "screening_flag": true,
+  "screening_decision_label": "flag_for_human_review",
+  "calibrated_probability_method": "sigmoid",
+  "calibrated_probability": 0.08,
+  "risk_band": "watchlist",
+  "risk_band_definition": "0.05 <= p < 0.10",
+  "disclaimer": "This output is not a diagnosis. It is a screening-support result that should be reviewed by an appropriate human professional."
+}

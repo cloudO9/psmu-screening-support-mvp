@@ -1,0 +1,17 @@
+feature,feature_group,used_in_current_combined_model,target_related,role
+C37_weekday_sum,time_use,True,False,input_feature
+C37_weekend_sum,time_use,True,False,input_feature
+Weekly_SNS_time2,time_use,True,False,input_feature
+SNS_use,time_use,True,False,input_feature
+Age,psychosocial,True,False,input_feature
+Gender,psychosocial,True,False,input_feature
+RSES_sum,psychosocial,True,False,input_feature
+CESD_sum,psychosocial,True,False,input_feature
+FB1,target_related,False,True,excluded_from_input_features
+FB2,target_related,False,True,excluded_from_input_features
+FB3,target_related,False,True,excluded_from_input_features
+FB4,target_related,False,True,excluded_from_input_features
+FB5,target_related,False,True,excluded_from_input_features
+FB6,target_related,False,True,excluded_from_input_features
+bsmas_total,target_related,False,True,excluded_from_input_features
+target_at_risk,target_related,False,True,excluded_from_input_features

@@ -1,0 +1,49 @@
+STEP 6A XGBOOST EXPERIMENT SUMMARY
+
+Purpose:
+This experiment evaluates XGBoost using the final combined feature set and selected balancing strategies.
+
+Important methodological note:
+Only training and validation splits were used. The test split was not used.
+
+Final combined features used:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Best XGBoost experiment by recall >= 0.70 rule:
+- Experiment: xgboost_oversample_1_to_1_no_weight
+- Threshold: 0.39
+- Precision: 0.103746
+- Recall: 0.705882
+- F1-score: 0.180905
+
+Best XGBoost experiment by recall >= 0.65 rule:
+- Experiment: xgboost_undersample_5_to_1_no_weight
+- Threshold: 0.19
+- Precision: 0.128302
+- Recall: 0.666667
+- F1-score: 0.21519
+
+Best XGBoost experiment by recall >= 0.60 rule:
+- Experiment: xgboost_undersample_5_to_1_no_weight
+- Threshold: 0.26
+- Precision: 0.164894
+- Recall: 0.607843
+- F1-score: 0.259414
+
+Best XGBoost experiment by validation PR-AUC:
+- Experiment: xgboost_original_ratio_weight
+- PR-AUC: 0.135501
+
+Best XGBoost experiment by validation ROC-AUC:
+- Experiment: xgboost_undersample_5_to_1_no_weight
+- ROC-AUC: 0.780898
+
+Next action:
+Run Step 6B for Random Forest separately. Then compare CatBoost, XGBoost, and Random Forest.

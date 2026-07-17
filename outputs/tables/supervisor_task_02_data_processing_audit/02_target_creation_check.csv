@@ -1,0 +1,7 @@
+check,value,status,interpretation
+usable_rows_count,6424,info,Number of rows available after removing cases where the target could not be created.
+bsmas_total_mismatch_count,0,pass,This should be 0 after tolerance-based comparison. A non-zero value means the saved BSMAS total does not match the recalculated total.
+target_mismatch_count,0,pass,This should be 0. A non-zero value means the saved target does not match the BSMAS >= 19 rule.
+target_rule,"target_at_risk = 1 if bsmas_total >= 19, else 0",info,The project is treated as a binary classification task.
+bsmas_total_min,6.0,info,Minimum observed BSMAS total in usable data.
+bsmas_total_max,30.0,info,Maximum observed BSMAS total in usable data.

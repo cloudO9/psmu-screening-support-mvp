@@ -1,0 +1,5 @@
+feature_set_name,number_of_features,features,purpose
+current_all_8_combined_features,8,"C37_weekday_sum, C37_weekend_sum, Weekly_SNS_time2, SNS_use, Age, Gender, RSES_sum, CESD_sum",Current baseline combined feature set.
+top_features_from_combined_ranking,5,"Weekly_SNS_time2, CESD_sum, RSES_sum, Gender, C37_weekend_sum",Candidate reduced feature set based on agreement across feature-importance checks.
+top_5_catboost_importance,5,"Weekly_SNS_time2, CESD_sum, RSES_sum, Gender, C37_weekend_sum",Candidate feature set based on CatBoost internal feature importance.
+top_5_permutation_importance,5,"CESD_sum, Weekly_SNS_time2, SNS_use, C37_weekend_sum, C37_weekday_sum",Candidate feature set based on validation-set permutation importance.

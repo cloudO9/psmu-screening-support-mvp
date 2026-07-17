@@ -1,0 +1,5 @@
+group,count,percentage_of_test,meaning
+true_positive,38,0.029548989113530325,At-risk adolescent correctly flagged by the screening model.
+false_positive,265,0.20606531881804044,Not-at-risk adolescent flagged for review.
+false_negative,25,0.019440124416796267,At-risk adolescent missed by the screening model.
+true_negative,958,0.744945567651633,Not-at-risk adolescent correctly not flagged.

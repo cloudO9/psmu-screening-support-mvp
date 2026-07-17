@@ -1,0 +1,4 @@
+comparison,duplicate_response_patterns,status,interpretation
+train_vs_validation,12,info,"Duplicate row values were checked. Because no unique respondent ID is available in the saved split files, this is not treated as confirmed respondent overlap."
+train_vs_test,20,info,"Duplicate row values were checked. Because no unique respondent ID is available in the saved split files, this is not treated as confirmed respondent overlap."
+validation_vs_test,3,info,"Duplicate row values were checked. Because no unique respondent ID is available in the saved split files, this is not treated as confirmed respondent overlap."

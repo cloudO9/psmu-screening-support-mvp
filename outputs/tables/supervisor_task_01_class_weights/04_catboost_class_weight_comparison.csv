@@ -1,0 +1,4 @@
+setting_name,positive_class_weight,best_iteration,validation_accuracy,validation_precision,validation_recall,validation_f1_score,validation_roc_auc
+lighter_weight_10,10.0,65,0.8705,0.1694,0.4118,0.24,0.7821
+ratio_weight,19.2512,121,0.7381,0.1189,0.6667,0.2018,0.7862
+stronger_weight_30,30.0,247,0.6592,0.1034,0.7647,0.1822,0.7848

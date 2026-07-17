@@ -1,0 +1,21 @@
+{
+  "final_calibration_method": "sigmoid",
+  "method_selection_data": "validation_only_repeated_stratified_cross_validation",
+  "method_selection_folds": 5,
+  "method_selection_repeats": 20,
+  "primary_selection_metric": "mean_log_loss",
+  "calibrator_fit_data": "full_validation_split_after_method_selection",
+  "final_test_role": "evaluation_only_after_method_selection",
+  "binary_screening_threshold": 0.3,
+  "balanced_comparison_threshold": 0.42,
+  "risk_band_probability_source": "prob_sigmoid",
+  "risk_bands": {
+    "low": "p < 0.05",
+    "watchlist": "0.05 <= p < 0.10",
+    "elevated": "0.10 <= p < 0.20",
+    "high": "p >= 0.20"
+  },
+  "risk_band_status": "descriptive communication categories, not clinical thresholds",
+  "risk_band_limitation": "The cutoffs predated this correction and earlier exploratory evidence reviewed test-set band diagnostics. They are retained for continuity and are not claimed to be independently selected or clinically validated.",
+  "important_note": "The binary screening decision uses the raw model probability threshold. The sigmoid calibrated probability is used only for probability display and descriptive risk bands."
+}

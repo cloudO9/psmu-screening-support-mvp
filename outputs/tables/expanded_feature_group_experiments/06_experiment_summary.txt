@@ -1,0 +1,28 @@
+Expanded feature-group experiment summary
+=========================================
+Test set used: No. These are validation-only experiments.
+Feature sets compared: 11
+Total model runs: 22
+
+Best overall validation run:
+- Feature set: combined_item_level_no_sums
+- Model: catboost_3to1_under_ratio_weight
+- PR-AUC: 0.241711
+- ROC-AUC: 0.838938
+- Threshold: 0.63
+- Precision: 0.201299
+- Recall: 0.607843
+- F1: 0.302439
+- Confusion matrix TN/FP/FN/TP: 853/123/20/31
+
+Best CatBoost validation run:
+- Feature set: combined_item_level_no_sums
+- PR-AUC: 0.241711
+- ROC-AUC: 0.838938
+- Threshold: 0.63
+- Precision: 0.201299
+- Recall: 0.607843
+- F1: 0.302439
+
+Interpretation rule:
+This step identifies promising feature sets only. It does not select the final model because the test set is still untouched.

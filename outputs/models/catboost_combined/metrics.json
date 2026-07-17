@@ -1,0 +1,43 @@
+{
+    "feature_group": "combined",
+    "model": "catboost",
+    "class_weighting": {
+        "negative_class_weight": 1.0,
+        "positive_class_weight": 19.251231527093594
+    },
+    "validation_metrics": {
+        "accuracy": 0.7361246348588121,
+        "precision": 0.11805555555555555,
+        "recall": 0.6666666666666666,
+        "f1_score": 0.20058997050147492,
+        "roc_auc": 0.7640529572484731,
+        "confusion_matrix": [
+            [
+                722,
+                254
+            ],
+            [
+                17,
+                34
+            ]
+        ]
+    },
+    "test_metrics": {
+        "accuracy": 0.7192846034214619,
+        "precision": 0.09289617486338798,
+        "recall": 0.5396825396825397,
+        "f1_score": 0.1585081585081585,
+        "roc_auc": 0.7255512725668082,
+        "confusion_matrix": [
+            [
+                891,
+                332
+            ],
+            [
+                29,
+                34
+            ]
+        ]
+    },
+    "best_iteration": 12
+}

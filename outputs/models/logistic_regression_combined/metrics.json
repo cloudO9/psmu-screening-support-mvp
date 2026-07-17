@@ -1,0 +1,39 @@
+{
+    "feature_group": "combined",
+    "model": "logistic_regression",
+    "class_weight": "balanced",
+    "validation_metrics": {
+        "accuracy": 0.682570593962999,
+        "precision": 0.1037463976945245,
+        "recall": 0.7058823529411765,
+        "f1_score": 0.18090452261306533,
+        "roc_auc": 0.76976856316297,
+        "confusion_matrix": [
+            [
+                665,
+                311
+            ],
+            [
+                15,
+                36
+            ]
+        ]
+    },
+    "test_metrics": {
+        "accuracy": 0.6796267496111975,
+        "precision": 0.09885057471264368,
+        "recall": 0.6825396825396826,
+        "f1_score": 0.17269076305220885,
+        "roc_auc": 0.742040779244377,
+        "confusion_matrix": [
+            [
+                831,
+                392
+            ],
+            [
+                20,
+                43
+            ]
+        ]
+    }
+}

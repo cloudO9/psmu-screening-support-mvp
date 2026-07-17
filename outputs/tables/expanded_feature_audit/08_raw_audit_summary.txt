@@ -1,0 +1,24 @@
+Expanded feature audit summary
+==============================
+Raw dataset path: /mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/raw/SNSdatasetENG_161217.sav
+Raw shape: 6664 rows x 51 columns
+Valid BSMAS target rows: 6424
+At-risk count: 317
+Not-at-risk count: 6107
+At-risk percentage among usable rows: 4.9346%
+
+Safety decisions:
+- FB1 to FB6 are target-defining BSMAS items and must not be used as input features.
+- RSES_sum and CESD_sum are safe current aggregate features, but should not be blindly combined with all individual scale items in a compact final model.
+- C37_weekday_sum and C37_weekend_sum are aggregate time-use features. Daily C37 variables should be tested separately or used for engineered features.
+- RSES_avg and CESD_avg duplicate the corresponding sums and are excluded by default.
+- weight1, weight2, and filter_$ are survey metadata or filter variables and are excluded from model features by default.
+
+Generated files:
+- 01_raw_column_inventory.csv
+- 02_missingness_by_column.csv
+- 03_candidate_feature_safety_table.csv
+- 04_excluded_columns_reason_table.csv
+- 05_target_creation_audit.csv
+- 06_feature_group_summary.csv
+- 07_safe_candidate_features_for_next_step.csv

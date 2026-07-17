@@ -1,0 +1,39 @@
+{
+  "final_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_selected_model_artifacts\\05_test_predictions_final_calibrated_sigmoid.csv",
+  "old_baseline_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_expanded_model\\test_predictions__old8_under3_ratio_weight.csv",
+  "feature_list_path": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_feature_list.csv",
+  "shap_importance_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_explainability\\03_global_shap_importance_test.csv",
+  "target_col": "target_at_risk",
+  "screening_threshold": 0.3,
+  "selected_features_for_error_analysis": [
+    "RSES6",
+    "C39a",
+    "CESD6",
+    "Weekly_Internet_time2",
+    "C38a_R",
+    "sns_hours_per_sns_day",
+    "C40a",
+    "CESD5",
+    "RSES8",
+    "RSES5",
+    "sns_30day_avg_daily_hours",
+    "Weekly_SNS_time2",
+    "cesd_effort_concentration_mean",
+    "cesd_affective_mean",
+    "rses_negative_statement_mean_raw",
+    "C38b_R",
+    "CESD4",
+    "RSES9",
+    "Gender",
+    "weekend_minus_weekday_hours"
+  ],
+  "outputs": {
+    "confusion_summary": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\01_confusion_group_summary.csv",
+    "probability_summary": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\02_probability_summary_by_confusion_group.csv",
+    "risk_band_summary": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\03_risk_band_summary_by_confusion_group.csv",
+    "feature_summary": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\04_feature_summary_by_confusion_group.csv",
+    "feature_contrasts": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\05_error_group_feature_contrasts.csv",
+    "top_error_cases": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\06_top_error_cases_by_probability.csv",
+    "old_vs_final_transition": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_error_analysis\\07_old_baseline_vs_final_group_transition.csv"
+  }
+}

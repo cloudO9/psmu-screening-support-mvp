@@ -1,0 +1,9 @@
+feature,permutation_importance_mean_average_precision,permutation_importance_std_average_precision,permutation_rank_average_precision
+CESD_sum,0.039333,0.01262,1
+Weekly_SNS_time2,0.036975,0.015638,2
+SNS_use,0.000278,0.002033,3
+C37_weekend_sum,-0.000521,0.002831,4
+C37_weekday_sum,-0.002577,0.004254,5
+Age,-0.004082,0.005418,6
+Gender,-0.008363,0.008375,7
+RSES_sum,-0.008399,0.009562,8

@@ -1,0 +1,19 @@
+{
+    "final_model_version": "catboost_undersample_not_at_risk_3_to_1_ratio_class_weight",
+    "model_path": "C:\\Users\\Admin\\Desktop\\adolescent_sm_risk_project_v2\\outputs\\models\\catboost_balancing_experiments\\undersample_not_at_risk_3_to_1_ratio_class_weight\\model.joblib",
+    "test_path": "C:\\Users\\Admin\\Desktop\\adolescent_sm_risk_project_v2\\data\\processed\\shared_splits\\test.csv",
+    "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+    ],
+    "final_threshold": 0.56,
+    "expected_value_mean": -0.018974398512484718,
+    "top_catboost_feature": "Weekly_SNS_time2",
+    "top_shap_feature": "Weekly_SNS_time2"
+}

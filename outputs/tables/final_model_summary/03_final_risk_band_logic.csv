@@ -1,0 +1,4 @@
+risk_band,calibrated_probability_rule,interpretation,count,observed_at_risk_count,observed_at_risk_rate
+Low risk,isotonic_probability < 0.10,The student shows a lower estimated risk profile based on the model probability.,1080,30,0.027778
+Medium risk,0.10 <= isotonic_probability < 0.20,The student shows some indicators associated with at-risk cases.,144,16,0.111111
+High risk,isotonic_probability >= 0.20,The student shows a higher estimated risk profile and may require closer attention.,62,17,0.274194

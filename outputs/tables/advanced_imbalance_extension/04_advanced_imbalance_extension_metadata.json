@@ -1,0 +1,21 @@
+{
+  "train_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\train.csv",
+  "validation_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\validation.csv",
+  "feature_set_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\expanded_feature_screening\\07_feature_set_definitions_for_next_experiment.csv",
+  "feature_set_name": "combined_item_level_no_sums",
+  "target_col": "target_at_risk",
+  "random_state": 42,
+  "n_splits": 5,
+  "n_repeats": 3,
+  "min_recall_for_threshold": 0.6,
+  "test_set_used": false,
+  "imbalanced_learn_available": true,
+  "candidates": [
+    "final_tuned_catboost_run22",
+    "balanced_random_forest",
+    "easy_ensemble",
+    "smote_logistic_regression",
+    "smote_random_forest"
+  ],
+  "note": "Supplementary imbalance-focused experiment. Main model-family selection remains based on the original project model families."
+}

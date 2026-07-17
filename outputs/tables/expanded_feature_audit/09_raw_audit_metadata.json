@@ -1,0 +1,35 @@
+{
+  "raw_path": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/raw/SNSdatasetENG_161217.sav",
+  "shape": {
+    "rows": 6664,
+    "columns": 51
+  },
+  "bsmas_items": [
+    "FB1",
+    "FB2",
+    "FB3",
+    "FB4",
+    "FB5",
+    "FB6"
+  ],
+  "current_features": [
+    "C37_weekday_sum",
+    "C37_weekend_sum",
+    "Weekly_SNS_time2",
+    "SNS_use",
+    "Age",
+    "Gender",
+    "RSES_sum",
+    "CESD_sum"
+  ],
+  "generated_outputs": [
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/01_raw_column_inventory.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/02_missingness_by_column.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/03_candidate_feature_safety_table.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/04_excluded_columns_reason_table.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/05_target_creation_audit.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/06_feature_group_summary.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/07_safe_candidate_features_for_next_step.csv",
+    "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/outputs/tables/expanded_feature_audit/08_raw_audit_summary.txt"
+  ]
+}

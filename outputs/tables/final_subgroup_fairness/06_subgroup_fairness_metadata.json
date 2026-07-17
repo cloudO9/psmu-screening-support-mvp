@@ -1,0 +1,20 @@
+{
+  "validation_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_selected_model_artifacts\\04_validation_predictions_final_calibrated_sigmoid.csv",
+  "test_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_selected_model_artifacts\\05_test_predictions_final_calibrated_sigmoid.csv",
+  "target_col": "target_at_risk",
+  "screening_threshold": 0.3,
+  "subgroup_variables": [
+    "gender_group",
+    "age_group",
+    "age_single_year",
+    "gender_age_group"
+  ],
+  "important_note": "Subgroup metrics are descriptive. Small subgroup positive counts can make recall, precision, PR-AUC and ROC-AUC unstable.",
+  "outputs": {
+    "subgroup_metrics": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_subgroup_fairness\\01_subgroup_metrics_validation_and_test.csv",
+    "gap_summary": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_subgroup_fairness\\02_subgroup_metric_gap_summary.csv",
+    "low_count_flags": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_subgroup_fairness\\03_low_count_subgroup_flags.csv",
+    "test_gender_age_intersection": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_subgroup_fairness\\04_test_gender_age_intersection_metrics.csv",
+    "test_gender_and_age_compact": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_subgroup_fairness\\05_test_gender_and_age_metrics_compact.csv"
+  }
+}

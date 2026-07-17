@@ -1,0 +1,157 @@
+{
+  "lock_name": "psmu_final_model_lock",
+  "lock_status": "locked_for_frontend_backend_integration",
+  "project": "Explainable Screening Tool for Identifying Adolescents at Risk of PSMU",
+  "active_final_model": {
+    "model_label": "final_tuned_catboost_run22",
+    "model_family": "CatBoostClassifier",
+    "feature_set": "combined_item_level_no_sums",
+    "feature_count": 38,
+    "training_strategy": "5:1 training-only undersampling",
+    "class_weight_mode": "sqrt_ratio_weight",
+    "model_load_source": "outputs/models/final_selected_model/final_selected_catboost_model.cbm",
+    "feature_list_load_source": "outputs/models/final_selected_model/final_selected_feature_list.csv",
+    "threshold_config_source": "outputs/models/final_selected_model/final_threshold_config.json",
+    "calibration_config_source": "outputs/models/final_selected_model/final_calibration_config.json",
+    "calibrator_source": "outputs/models/final_selected_model/final_sigmoid_calibrator.json"
+  },
+  "active_backend_sources_only": [
+    "outputs/models/final_selected_model/final_selected_catboost_model.cbm",
+    "outputs/models/final_selected_model/final_selected_feature_list.csv",
+    "outputs/models/final_selected_model/final_model_metadata.json",
+    "outputs/models/final_selected_model/final_threshold_config.json",
+    "outputs/models/final_selected_model/final_calibration_config.json",
+    "outputs/models/final_selected_model/final_sigmoid_calibrator.json"
+  ],
+  "evidence_pack_duplicates": [
+    "outputs/final_ml_evidence_pack/01_model_artifacts/final_selected_catboost_model.cbm",
+    "outputs/final_ml_evidence_pack/01_model_artifacts/final_selected_feature_list.csv",
+    "outputs/final_ml_evidence_pack/01_model_artifacts/final_model_metadata.json",
+    "outputs/final_ml_evidence_pack/01_model_artifacts/final_threshold_config.json",
+    "outputs/final_ml_evidence_pack/01_model_artifacts/final_calibration_config.json"
+  ],
+  "thresholding": {
+    "binary_screening_threshold_raw_probability": 0.3,
+    "balanced_comparison_threshold_raw_probability": 0.42,
+    "threshold_probability_source": "raw_catboost_probability"
+  },
+  "calibration_and_risk_display": {
+    "calibration_method": "sigmoid",
+    "risk_band_probability_source": "prob_sigmoid",
+    "risk_bands": {
+      "low": "p < 0.05",
+      "watchlist": "0.05 <= p < 0.10",
+      "elevated": "0.10 <= p < 0.20",
+      "high": "p >= 0.20"
+    },
+    "method_selection_data": "validation_only_repeated_stratified_cross_validation",
+    "calibrator_fit_data": "full_validation_split_after_method_selection",
+    "final_test_role": "evaluation_only_after_method_selection",
+    "risk_band_status": "descriptive communication categories, not clinical thresholds",
+    "risk_band_limitation": "Cutoffs predated the correction and earlier exploratory evidence reviewed test-set band diagnostics; they are retained for continuity and are not claimed as independently selected or clinically validated."
+  },
+  "required_model_feature_order": [
+    "C37_weekday_sum",
+    "C37_weekend_sum",
+    "C38a_R",
+    "C38b_R",
+    "C39a",
+    "C40a",
+    "Weekly_Internet_time2",
+    "Weekly_SNS_time2",
+    "Internet_use",
+    "SNS_use",
+    "internet_total_days",
+    "weekend_heavy_ratio",
+    "weekend_minus_weekday_hours",
+    "weekly_sns_to_internet_ratio",
+    "sns_hours_per_sns_day",
+    "sns_30day_avg_daily_hours",
+    "Age",
+    "Gender",
+    "RSES1",
+    "RSES2",
+    "RSES3",
+    "RSES4",
+    "RSES5",
+    "RSES6",
+    "RSES7",
+    "RSES8",
+    "RSES9",
+    "RSES10",
+    "CESD1",
+    "CESD2",
+    "CESD3",
+    "CESD4",
+    "CESD5",
+    "CESD6",
+    "rses_positive_statement_mean_raw",
+    "rses_negative_statement_mean_raw",
+    "cesd_affective_mean",
+    "cesd_effort_concentration_mean"
+  ],
+  "forbidden_model_features_and_frontend_inputs": [
+    "FB1",
+    "FB2",
+    "FB3",
+    "FB4",
+    "FB5",
+    "FB6",
+    "bsmas_total",
+    "target_at_risk",
+    "source_row_id"
+  ],
+  "backend_output_fields": [
+    "raw_probability",
+    "screening_threshold",
+    "screening_flag",
+    "calibrated_probability",
+    "risk_band",
+    "non_diagnostic_message",
+    "top_explanation_features"
+  ],
+  "verification": {
+    "model_file": {
+      "path": "outputs/models/final_selected_model/final_selected_catboost_model.cbm",
+      "size_bytes": 127736,
+      "sha256": "4d0f938e0e41f082df8f0ad7a2178fe86d9093dcca7d6150191c25315893ffff"
+    },
+    "feature_list_file": {
+      "path": "outputs/models/final_selected_model/final_selected_feature_list.csv",
+      "size_bytes": 538,
+      "sha256": "8baee0e375b380236532c28e7345cb639b504722e84267c2f231f6ee85cdacca"
+    },
+    "metadata_file": {
+      "path": "outputs/models/final_selected_model/final_model_metadata.json",
+      "size_bytes": 721,
+      "sha256": "05ed3c37beb5e9fe2ebbf98dd8c4f4ccf5d378aeec9797c56989c52643450b44"
+    },
+    "threshold_config_file": {
+      "path": "outputs/models/final_selected_model/final_threshold_config.json",
+      "size_bytes": 917,
+      "sha256": "0fd32c5cf7131a45ef6feba034531294955c4920de457b62f6b8ab86f6477175"
+    },
+    "calibration_config_file": {
+      "path": "outputs/models/final_selected_model/final_calibration_config.json",
+      "size_bytes": 1170,
+      "sha256": "4271538ca815340eb649627b58b2087f9def8cdaf395d2ee17883e628eecbbb7"
+    },
+    "model_feature_count_loaded_from_cbm": 38,
+    "feature_csv_count": 38,
+    "model_feature_names_match_feature_csv": true,
+    "forbidden_feature_overlap": [],
+    "lock_checks_passed": true,
+    "sigmoid_calibrator_file": {
+      "path": "outputs/models/final_selected_model/final_sigmoid_calibrator.json",
+      "size_bytes": 633,
+      "sha256": "612766fb20968d010034df99ba71c6c9ef9990708b5bbb28184105d03fae5fdb"
+    },
+    "startup_hash_verification_required": true,
+    "verified_artifact_count": 6
+  },
+  "repository_boundary": {
+    "historical_experiment_outputs_present": true,
+    "instruction_for_backend": "Ignore old experiment folders and load only the paths listed in active_backend_sources_only.",
+    "cleanup_status": "Historical outputs remain as academic evidence and are labelled by outputs/README.md. Active backend files are limited to active_backend_sources_only."
+  }
+}

@@ -1,0 +1,4 @@
+rank,model,best_validation_experiment,sampling,sampling_ratio,class_weight,train_not_at_risk_after_sampling,train_at_risk_after_sampling,train_total_after_sampling,validation_roc_auc,validation_pr_auc,selected_validation_threshold,validation_precision,validation_recall,validation_f1
+1,CatBoost,undersample_not_at_risk_3_to_1_ratio_class_weight,undersample_not_at_risk,3.0,resampled_ratio,609,203,812,0.797885,0.162053,0.56,0.137097,0.666667,0.227425
+2,XGBoost,xgboost_undersample_5_to_1_no_weight,undersample_not_at_risk,5.0,none,1015,203,1218,0.780898,0.135085,0.19,0.128302,0.666667,0.21519
+3,Random Forest,random_forest_undersample_3_to_1_ratio_weight,undersample_not_at_risk,3.0,ratio,609,203,812,0.794399,0.151257,0.5,0.125,0.666667,0.210526

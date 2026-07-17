@@ -1,0 +1,8 @@
+feature,not_at_risk_mean,at_risk_mean,mean_difference_at_risk_minus_not_at_risk,not_at_risk_median,at_risk_median,median_difference_at_risk_minus_not_at_risk
+C37_weekday_sum,3.5522,3.6158,0.0635,4.0,4.0,0.0
+C37_weekend_sum,2.6039,2.6749,0.071,3.0,3.0,0.0
+Weekly_SNS_time2,21.8338,34.0944,12.2606,17.5,42.0,24.5
+SNS_use,0.974,0.9745,0.0005,1.0,1.0,0.0
+Age,16.5895,16.601,0.0115,17.0,17.0,0.0
+RSES_sum,27.5261,24.1841,-3.342,27.0,25.0,-2.0
+CESD_sum,11.3607,14.2514,2.8907,11.0,14.0,3.0

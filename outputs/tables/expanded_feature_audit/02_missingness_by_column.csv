@@ -1,0 +1,52 @@
+column_name,column_label,missing_count,missing_pct,feature_group,recommended_action
+filter_$,(Internet_use = 1) & (SNS_use = 1) (FILTER),451,0.06767707082833133,survey_metadata,exclude_from_model_features
+RSES_avg,RSES scale mean,443,0.0664765906362545,duplicate_aggregate,exclude_by_default
+RSES_sum,RSES scale total score,443,0.0664765906362545,psychosocial_current_aggregate,keep_as_baseline_feature
+RSES9,"All in all, I am inclined to feel that I am a failure.",359,0.053871548619447776,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES7,"I feel that I'm a person of worth, at least on an equal plane with others.",346,0.05192076830732293,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+CESD_avg,CESD scale mean,343,0.051470588235294115,duplicate_aggregate,exclude_by_default
+CESD_sum,CESD scale total score,343,0.051470588235294115,psychosocial_current_aggregate,keep_as_baseline_feature
+RSES8,I wish I could have more respect for myself.,341,0.05117046818727491,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES10,I take a positive attitude toward myself.,332,0.04981992797118848,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+CESD4,I felt that everything I did was an effort.,327,0.049069627851140454,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+CESD3,I felt depressed.,322,0.04831932773109244,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+SNS_use,,321,0.04816926770708283,time_use_current_aggregate,keep_as_baseline_feature
+Weekly_SNS_time2,C39a_R*C40a_R if ~ ((C39a_R=0 & C40a_R ~= 0) | (C39a_R ~= 0 & C40a_R=0)),321,0.04816926770708283,time_use_current_aggregate,keep_as_baseline_feature
+CESD2,I had trouble keeping my mind on what I was doing.,317,0.047569027611044416,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+CESD5,I felt sad.,316,0.047418967587034816,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+CESD6,"I could not get 'going' (family, work)",315,0.04726890756302521,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+RSES6,I certainly feel useless at times.,314,0.04711884753901561,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES5,I feel I do not have much to be proud of.,305,0.04576830732292917,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES4,I am able to do things as well as most other people.,300,0.045018007202881155,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+CESD1,I did not feel like eating; my appetite was poor.,290,0.04351740696278512,psychosocial_CESD_item,test_in_item_level_or_selected_item_feature_set
+RSES2,At times I think I am no good at all.,286,0.0429171668667467,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES3,I feel that I have a number of good qualities.,281,0.04216686674669868,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+RSES1,"On the whole, I am satisfied with myself.",263,0.03946578631452581,psychosocial_RSES_item,test_in_item_level_or_selected_item_feature_set
+FB4,Tried to cut down on the use of SM without success,229,0.03436374549819928,target_definition,exclude_from_features
+Internet_use,,229,0.03436374549819928,time_use_additional,keep_as_candidate
+Weekly_Internet_time2,(C37_weekday_sum * C38a_R) + (C37_weekend_sum * C38b_R) excluding inconsistent respondents,229,0.03436374549819928,time_use_additional,keep_as_candidate
+FB2,Spent more time on SM than initially intended,226,0.03391356542617047,target_definition,exclude_from_features
+FB5,Become restless or troubled if you have been prohibited from using SM,220,0.033013205282112844,target_definition,exclude_from_features
+FB3,Used SM in order to forget about personal problems,216,0.03241296518607443,target_definition,exclude_from_features
+FB6,Used SM so much that it has had a negative impact on your job/studies,214,0.03211284513805522,target_definition,exclude_from_features
+FB1,Spent a lot of time thinking about SM or planned use of SM,201,0.03016206482593037,target_definition,exclude_from_features
+C39a,Internet days last week: Social media,123,0.01845738295318127,time_use_additional,keep_as_candidate
+C38b,Internet use: Typical weekend day,76,0.011404561824729893,time_use_original_coded,usually_exclude_if_R_version_used
+C38b_R,Internet use: Typical weekend day - continuous,76,0.011404561824729893,time_use_continuous,keep_as_candidate
+C40a,Internet hours last 30 days: Social media,71,0.010654261704681874,time_use_additional,keep_as_candidate
+C38a,Internet use: Typical weekday,51,0.007653061224489796,time_use_original_coded,usually_exclude_if_R_version_used
+C38a_R,Internet use: Typical weekday - continuous,51,0.007653061224489796,time_use_continuous,keep_as_candidate
+C37.1,Internet use day past week: None,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.2,Internet use day past week: Monday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.3,Internet use day past week: Tuesday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.4,Internet use day past week: Wednesday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.5,Internet use day past week: Thursday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.6,Internet use day past week: Friday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.7,Internet use day past week: Saturday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37.8,Internet use day past week: Sunday,33,0.004951980792316926,time_use_raw_daily,test_in_raw_time_feature_set_only
+C37_weekday_sum,Number of weekdays using the Internet,33,0.004951980792316926,time_use_current_aggregate,keep_as_baseline_feature
+C37_weekend_sum,Number of weekend days using the Internet,33,0.004951980792316926,time_use_current_aggregate,keep_as_baseline_feature
+Age,,5,0.0007503001200480192,demographic,keep_as_candidate
+Gender,Sex,0,0.0,demographic,keep_as_candidate
+weight1,mátrix súlyváltozó a teljes 9-10 évfolyamra / matrix weight on the whole 9th 10th classes,0,0.0,survey_metadata,exclude_from_model_features
+weight2,mátrix súlyváltozó a 16 évesekre / matrix weight on 16 year old,0,0.0,survey_metadata,exclude_from_model_features

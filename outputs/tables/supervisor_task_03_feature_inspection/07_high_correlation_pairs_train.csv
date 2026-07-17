@@ -1,0 +1,2 @@
+feature_1,feature_2,spearman_correlation,absolute_correlation,interpretation
+none,none,0,0,No numeric feature pairs reached the high-correlation threshold.

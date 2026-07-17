@@ -1,0 +1,32 @@
+{
+    "best_by_recall": {
+        "setting_name": "stronger_weight_30",
+        "positive_class_weight": 30.0,
+        "best_iteration": 247,
+        "validation_accuracy": 0.6592015579357352,
+        "validation_precision": 0.10344827586206896,
+        "validation_recall": 0.7647058823529411,
+        "validation_f1_score": 0.1822429906542056,
+        "validation_roc_auc": 0.7847557055609129
+    },
+    "best_by_f1": {
+        "setting_name": "lighter_weight_10",
+        "positive_class_weight": 10.0,
+        "best_iteration": 65,
+        "validation_accuracy": 0.8704965920155794,
+        "validation_precision": 0.1693548387096774,
+        "validation_recall": 0.4117647058823529,
+        "validation_f1_score": 0.24,
+        "validation_roc_auc": 0.7821239151398264
+    },
+    "best_by_auc": {
+        "setting_name": "ratio_weight",
+        "positive_class_weight": 19.251231527093594,
+        "best_iteration": 121,
+        "validation_accuracy": 0.7380720545277507,
+        "validation_precision": 0.11888111888111888,
+        "validation_recall": 0.6666666666666666,
+        "validation_f1_score": 0.20178041543026706,
+        "validation_roc_auc": 0.786172050787528
+    }
+}

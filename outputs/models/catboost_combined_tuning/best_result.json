@@ -1,0 +1,12 @@
+{
+    "run_number": 2.0,
+    "depth": 4.0,
+    "learning_rate": 0.03,
+    "l2_leaf_reg": 5.0,
+    "best_iteration": 121.0,
+    "validation_accuracy": 0.7380720545277507,
+    "validation_precision": 0.11888111888111888,
+    "validation_recall": 0.6666666666666666,
+    "validation_f1_score": 0.20178041543026706,
+    "validation_roc_auc": 0.786172050787528
+}

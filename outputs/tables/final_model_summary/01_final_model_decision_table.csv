@@ -1,0 +1,13 @@
+item,decision,reason
+Final model family,CatBoost,"CatBoost gave the best validation screening performance and remained stronger than XGBoost, Random Forest, and the tested ensemble for the project objective."
+Final model version,catboost_undersample_not_at_risk_3_to_1_ratio_class_weight,This version used the best balancing setup selected from validation experiments.
+Feature set,All 8 combined features,"Reduced feature sets did not clearly improve validation performance, so the full combined feature set was retained."
+Training balancing method,Undersample not-at-risk class to 3:1,"The at-risk class was the minority class, so the not-at-risk class was reduced during training only."
+Class weighting,Ratio-based class weight after sampling,"After 3:1 undersampling, the positive class weight was 3.0, giving higher importance to the at-risk class during training."
+Classification threshold,0.56,The threshold was selected using validation performance under the recall-oriented screening rule.
+App probability output,Isotonic calibrated probability,Isotonic calibration improved probability calibration and is more suitable for risk-band display.
+Final test precision,0.131206,Precision shows the proportion of predicted at-risk students who were actually at risk.
+Final test recall,0.587302,Recall shows the proportion of truly at-risk students detected by the model.
+Final test F1-score,0.214493,F1-score summarises the balance between precision and recall.
+Final test ROC-AUC,0.752339,ROC-AUC measures overall ranking ability across thresholds.
+Final test PR-AUC,0.180987,PR-AUC is important because the at-risk class is rare.

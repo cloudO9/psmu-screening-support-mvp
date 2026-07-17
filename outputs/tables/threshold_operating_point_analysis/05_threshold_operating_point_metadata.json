@@ -1,0 +1,6 @@
+{
+  "validation_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_expanded_model\\validation_predictions__final_tuned_catboost_run22.csv",
+  "test_predictions_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\final_expanded_model\\test_predictions__final_tuned_catboost_run22.csv",
+  "threshold_range": "0.05 to 0.95 by 0.01",
+  "important_note": "Operating points are selected using validation predictions. Test threshold table is for reporting and interpretation only, not for selecting the final threshold."
+}

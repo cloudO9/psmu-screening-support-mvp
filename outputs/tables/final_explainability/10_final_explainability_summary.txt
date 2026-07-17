@@ -1,0 +1,90 @@
+Final explainability complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\final_explainability
+Figure folder: C:\FYP\psmu_v2\outputs\figures\final_explainability
+
+Top CatBoost feature importance:
+                    feature_name  prediction_values_change_importance
+                           CESD6                             5.047639
+                           RSES6                             4.957339
+                           CESD5                             4.917680
+                          C38a_R                             4.833389
+                            C39a                             4.758864
+rses_negative_statement_mean_raw                             4.534784
+             cesd_affective_mean                             4.529623
+           Weekly_Internet_time2                             4.301565
+           sns_hours_per_sns_day                             4.047524
+                            C40a                             3.416706
+                           RSES5                             3.297270
+                             Age                             3.246295
+                           CESD4                             3.111418
+  cesd_effort_concentration_mean                             2.956733
+    weekly_sns_to_internet_ratio                             2.788806
+
+Top global SHAP importance:
+                    feature_name  mean_abs_shap  mean_shap  median_abs_shap  positive_contribution_rate  negative_contribution_rate
+                           RSES6       0.229010  -0.041745         0.226792                    0.481337                    0.518663
+                            C39a       0.206076  -0.006820         0.150804                    0.691291                    0.308709
+                           CESD6       0.172645  -0.047624         0.200976                    0.566874                    0.433126
+           Weekly_Internet_time2       0.169425  -0.046431         0.172794                    0.328149                    0.671851
+                          C38a_R       0.166002  -0.051129         0.153787                    0.202955                    0.797045
+           sns_hours_per_sns_day       0.139876  -0.033650         0.141824                    0.436236                    0.563764
+                            C40a       0.139176  -0.034800         0.150886                    0.331260                    0.668740
+                           CESD5       0.117411  -0.036296         0.092904                    0.231726                    0.768274
+                           RSES8       0.114817  -0.018048         0.110390                    0.517107                    0.482893
+                           RSES5       0.109038  -0.021139         0.096877                    0.376361                    0.623639
+       sns_30day_avg_daily_hours       0.101267  -0.024388         0.108100                    0.330482                    0.669518
+                Weekly_SNS_time2       0.093376  -0.022043         0.102270                    0.450233                    0.549767
+  cesd_effort_concentration_mean       0.091888  -0.028464         0.083984                    0.190513                    0.809487
+             cesd_affective_mean       0.087031  -0.019738         0.071735                    0.332037                    0.667963
+rses_negative_statement_mean_raw       0.085396  -0.018411         0.078458                    0.398134                    0.601866
+
+Top SHAP direction summary:
+                    feature_name  mean_abs_shap  mean_shap  positive_contribution_rate  negative_contribution_rate feature_type  spearman_feature_value_vs_shap  mean_feature_value_when_shap_positive  mean_feature_value_when_shap_negative
+                           RSES6       0.229010  -0.041745                    0.481337                    0.518663      numeric                       -0.804432                               1.682820                               3.375573
+                            C39a       0.206076  -0.006820                    0.691291                    0.308709      numeric                        0.803848                               8.000000                               3.895161
+                           CESD6       0.172645  -0.047624                    0.566874                    0.433126      numeric                        0.916371                               2.306419                               1.028791
+           Weekly_Internet_time2       0.169425  -0.046431                    0.328149                    0.671851      numeric                        0.816432                              37.877962                              14.859146
+                          C38a_R       0.166002  -0.051129                    0.202955                    0.797045      numeric                        0.811549                               6.000000                               2.368473
+           sns_hours_per_sns_day       0.139876  -0.033650                    0.436236                    0.563764      numeric                        0.951239                               4.863515                               1.386761
+                            C40a       0.139176  -0.034800                    0.331260                    0.668740      numeric                        0.961077                               5.988263                               3.517647
+                           CESD5       0.117411  -0.036296                    0.231726                    0.768274      numeric                        0.680211                               3.249883                               1.722765
+                           RSES8       0.114817  -0.018048                    0.517107                    0.482893      numeric                       -0.843247                               1.666594                               3.340486
+                           RSES5       0.109038  -0.021139                    0.376361                    0.623639      numeric                       -0.918301                               1.688035                               3.323007
+       sns_30day_avg_daily_hours       0.101267  -0.024388                    0.330482                    0.669518      numeric                        0.862696                               0.199686                               0.117313
+                Weekly_SNS_time2       0.093376  -0.022043                    0.450233                    0.549767      numeric                        0.970059                              37.333333                               9.296467
+  cesd_effort_concentration_mean       0.091888  -0.028464                    0.190513                    0.809487      numeric                        0.811374                               2.867088                               1.651457
+             cesd_affective_mean       0.087031  -0.019738                    0.332037                    0.667963      numeric                        0.726145                               2.735747                               1.720806
+rses_negative_statement_mean_raw       0.085396  -0.018411                    0.398134                    0.601866      numeric                       -0.922712                               1.855592                               3.065549
+
+Top SHAP features by confusion group:
+confusion_group  group_count                   feature_name  mean_abs_shap  mean_shap
+ false_negative           25                          RSES6       0.219583  -0.038091
+ false_negative           25                           C39a       0.211115  -0.028988
+ false_negative           25                          CESD6       0.188263  -0.028017
+ false_negative           25                         C38a_R       0.179558  -0.095172
+ false_negative           25          Weekly_Internet_time2       0.175549  -0.073211
+ false_negative           25          sns_hours_per_sns_day       0.138025  -0.071681
+ false_negative           25                           C40a       0.133401  -0.056863
+ false_negative           25                          CESD5       0.110804  -0.004962
+ false_negative           25 cesd_effort_concentration_mean       0.106863   0.001054
+ false_negative           25                          RSES8       0.103934   0.021770
+ false_negative           25                          CESD4       0.103912  -0.013489
+ false_negative           25               Weekly_SNS_time2       0.102986  -0.056677
+ false_negative           25                          RSES5       0.096067  -0.027260
+ false_negative           25      sns_30day_avg_daily_hours       0.094849  -0.037313
+ false_negative           25                         C38b_R       0.085523  -0.036583
+ false_positive          265                         C38a_R       0.208748   0.110755
+ false_positive          265                          RSES6       0.189111   0.083929
+ false_positive          265          Weekly_Internet_time2       0.179961   0.107809
+ false_positive          265                          CESD5       0.171400   0.041702
+ false_positive          265                          CESD6       0.162410   0.049828
+ false_positive          265                           C39a       0.140642   0.099499
+ false_positive          265                           C40a       0.134144   0.101209
+ false_positive          265          sns_hours_per_sns_day       0.131709   0.104898
+ false_positive          265 cesd_effort_concentration_mean       0.111466   0.029512
+ false_positive          265            cesd_affective_mean       0.106096   0.036756
+ false_positive          265      sns_30day_avg_daily_hours       0.102558   0.074084
+ false_positive          265                          RSES8       0.099864   0.033335
+ false_positive          265                          RSES5       0.097093   0.024064
+ false_positive          265               Weekly_SNS_time2       0.091383   0.075462
+ false_positive          265                         C38b_R       0.088983   0.054129

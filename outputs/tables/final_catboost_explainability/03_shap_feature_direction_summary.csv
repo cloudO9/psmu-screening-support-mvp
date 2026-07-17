@@ -1,0 +1,10 @@
+feature,analysis_type,feature_value,spearman_correlation_feature_value_vs_shap,mean_shap_value,interpretation
+C37_weekday_sum,numeric_spearman_correlation,all_numeric_values,0.107945,-0.009765,higher_values_tend_to_increase_predicted_risk
+C37_weekend_sum,numeric_spearman_correlation,all_numeric_values,-0.101188,-0.00367,higher_values_tend_to_decrease_predicted_risk
+Weekly_SNS_time2,numeric_spearman_correlation,all_numeric_values,0.970519,-0.229985,higher_values_tend_to_increase_predicted_risk
+SNS_use,numeric_spearman_correlation,all_numeric_values,-0.29584,-0.003286,higher_values_tend_to_decrease_predicted_risk
+Age,numeric_spearman_correlation,all_numeric_values,0.041482,-0.009821,higher_values_tend_to_increase_predicted_risk
+Gender,categorical_mean_shap,1.0,,0.021023,Mean SHAP contribution for this Gender category.
+Gender,categorical_mean_shap,2.0,,-0.029613,Mean SHAP contribution for this Gender category.
+RSES_sum,numeric_spearman_correlation,all_numeric_values,-0.853941,-0.101737,higher_values_tend_to_decrease_predicted_risk
+CESD_sum,numeric_spearman_correlation,all_numeric_values,0.699584,-0.202967,higher_values_tend_to_increase_predicted_risk

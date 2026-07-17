@@ -1,0 +1,15 @@
+feature,target_class,class_label,count,missing_count,mean,median,standard_deviation,minimum,maximum
+C37_weekday_sum,0,not_at_risk,3895,13,3.5522,4.0,1.1048,0.0,4.0
+C37_weekday_sum,1,at_risk,203,0,3.6158,4.0,1.117,0.0,4.0
+C37_weekend_sum,0,not_at_risk,3895,13,2.6039,3.0,0.8916,0.0,3.0
+C37_weekend_sum,1,at_risk,203,0,2.6749,3.0,0.8633,0.0,3.0
+Weekly_SNS_time2,0,not_at_risk,3725,183,21.8338,17.5,15.7858,0.0,42.0
+Weekly_SNS_time2,1,at_risk,196,7,34.0944,42.0,13.0441,0.0,42.0
+SNS_use,0,not_at_risk,3725,183,0.974,1.0,0.1593,0.0,1.0
+SNS_use,1,at_risk,196,7,0.9745,1.0,0.1581,0.0,1.0
+Age,0,not_at_risk,3907,1,16.5895,17.0,0.9465,15.0,22.0
+Age,1,at_risk,203,0,16.601,17.0,1.0213,15.0,20.0
+RSES_sum,0,not_at_risk,3763,145,27.5261,27.0,6.0919,10.0,40.1118
+RSES_sum,1,at_risk,196,7,24.1841,25.0,5.7923,10.0,40.0
+CESD_sum,0,not_at_risk,3805,103,11.3607,11.0,3.6306,6.0,24.0
+CESD_sum,1,at_risk,200,3,14.2514,14.0,4.4834,6.0,24.0

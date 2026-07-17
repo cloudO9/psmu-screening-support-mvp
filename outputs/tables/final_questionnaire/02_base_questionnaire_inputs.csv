@@ -1,0 +1,28 @@
+base_input_name,input_group,questionnaire_label,suggested_question,allowed_input_type,unit,frontend_control,required_for_app,source_model_feature,manual_review_required
+age,demographic,Age,What is your age?,number,years,number_input,True,Age,False
+gender,demographic,Gender,What is your gender?,categorical,coded category matching training data,select,True,Gender,False
+CESD1,depressive_symptoms,CES-D item 1,Use the validated wording for CESD1 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD1,True
+CESD2,depressive_symptoms,CES-D item 2,Use the validated wording for CESD2 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD2,True
+CESD3,depressive_symptoms,CES-D item 3,Use the validated wording for CESD3 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD3,True
+CESD4,depressive_symptoms,CES-D item 4,Use the validated wording for CESD4 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD4,True
+CESD5,depressive_symptoms,CES-D item 5,Use the validated wording for CESD5 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD5,True
+CESD6,depressive_symptoms,CES-D item 6,Use the validated wording for CESD6 from the original CES-D questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,CESD6,True
+weekday_internet_hours,internet_use,Typical weekday internet use,"On a typical weekday, about how many hours do you use the internet?",number,hours,number_input,True,C38a_R,False
+weekday_internet_sum,internet_use,Weekday internet use sum,Enter the weekday internet-use sum as computed from the daily internet-use items.,number,dataset-coded sum,computed_or_number_input,True,C37_weekday_sum,True
+weekend_internet_hours,internet_use,Typical weekend internet use,"On a typical weekend day, about how many hours do you use the internet?",number,hours,number_input,True,C38b_R,False
+weekend_internet_sum,internet_use,Weekend internet use sum,Enter the weekend internet-use sum as computed from the daily internet-use items.,number,dataset-coded sum,computed_or_number_input,True,C37_weekend_sum,True
+weekly_internet_time,internet_use,Weekly internet time,Weekly internet time should be computed using the same formula used in the modelling dataset.,number,hours per week,computed_backend_feature,True,Weekly_Internet_time2,True
+RSES1,self_esteem,RSES item 1,Use the validated wording for RSES1 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES1,True
+RSES10,self_esteem,RSES item 10,Use the validated wording for RSES10 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES10,True
+RSES2,self_esteem,RSES item 2,Use the validated wording for RSES2 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES2,True
+RSES3,self_esteem,RSES item 3,Use the validated wording for RSES3 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES3,True
+RSES4,self_esteem,RSES item 4,Use the validated wording for RSES4 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES4,True
+RSES5,self_esteem,RSES item 5,Use the validated wording for RSES5 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES5,True
+RSES6,self_esteem,RSES item 6,Use the validated wording for RSES6 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES6,True
+RSES7,self_esteem,RSES item 7,Use the validated wording for RSES7 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES7,True
+RSES8,self_esteem,RSES item 8,Use the validated wording for RSES8 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES8,True
+RSES9,self_esteem,RSES item 9,Use the validated wording for RSES9 from the original RSES questionnaire/codebook.,ordinal,Likert-coded response matching training data,radio_or_select,True,RSES9,True
+sns_days_last_week,sns_use,Social media days used last week,On how many days in the past week did you use social media?,integer,days,number_input,True,C39a,False
+sns_hours_last_30_days,sns_use,Social media use in the last 30 days,"According to the dataset coding, record the social media use value corresponding to C40a.",number,dataset-coded hours/value,number_input,True,C40a,True
+sns_use,sns_use,Social media use,Record the social media use value corresponding to the original SNS_use variable.,number_or_category,dataset-coded value,number_or_select,True,SNS_use,True
+weekly_sns_time,sns_use,Weekly social media time,Weekly social media time should be computed using the same formula used in the modelling dataset.,number,hours per week,computed_backend_feature,True,Weekly_SNS_time2,True

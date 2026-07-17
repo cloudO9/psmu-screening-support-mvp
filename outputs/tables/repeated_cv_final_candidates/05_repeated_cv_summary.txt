@@ -1,0 +1,18 @@
+Repeated cross-validation complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\repeated_cv_final_candidates
+
+Files written:
+1. C:\FYP\psmu_v2\outputs\tables\repeated_cv_final_candidates\01_repeated_cv_fold_results.csv
+2. C:\FYP\psmu_v2\outputs\tables\repeated_cv_final_candidates\02_repeated_cv_candidate_summary.csv
+3. C:\FYP\psmu_v2\outputs\tables\repeated_cv_final_candidates\03_repeated_cv_compact_ranking.csv
+4. C:\FYP\psmu_v2\outputs\tables\repeated_cv_final_candidates\04_repeated_cv_metadata.json
+
+Compact ranking:
+           candidate_name                feature_set_name      imbalance_strategy  feature_count  fold_count  pr_auc_mean  pr_auc_std  roc_auc_mean  roc_auc_std  precision_mean  precision_std  recall_mean  recall_std  f1_mean   f1_std    fp_mean   fn_mean   tp_mean  threshold_mean
+      itemlevel_under5to1     combined_item_level_no_sums under_5to1_ratio_weight             38          15     0.218158    0.042371      0.810119     0.029664        0.173339       0.024885     0.631425    0.031518 0.271017 0.031254 156.866667 18.733333 32.066667        0.520000
+itemlevel_original_weight     combined_item_level_no_sums   original_ratio_weight             38          15     0.212216    0.040269      0.806074     0.033733        0.167585       0.036417     0.644340    0.035996 0.264175 0.046208 170.933333 18.066667 32.733333        0.446000
+       itemlevel_over3to1     combined_item_level_no_sums  over_to_3to1_no_weight             38          15     0.211376    0.042016      0.809111     0.030679        0.171681       0.029782     0.618092    0.022179 0.267328 0.035150 156.466667 19.400000 31.400000        0.242000
+      itemlevel_under3to1     combined_item_level_no_sums under_3to1_ratio_weight             38          15     0.209080    0.043514      0.810795     0.025157        0.169089       0.031431     0.631268    0.033237 0.265048 0.038217 164.066667 18.733333 32.066667        0.543333
+      itemlevel_under2to1     combined_item_level_no_sums under_2to1_ratio_weight             38          15     0.207522    0.039724      0.809744     0.025250        0.171250       0.035269     0.648366    0.041273 0.268736 0.041340 166.933333 17.866667 32.933333        0.574000
+    sums_noitems_over3to1 combined_expanded_sums_no_items  over_to_3to1_no_weight             25          15     0.200822    0.034718      0.793351     0.025306        0.158688       0.024967     0.636444    0.035751 0.252857 0.032189 177.333333 18.466667 32.333333        0.244667
+       current8_under3to1              current_8_baseline under_3to1_ratio_weight              8          15     0.174948    0.033758      0.778341     0.030981        0.135097       0.022133     0.632497    0.035029 0.221978 0.031242 211.200000 18.666667 32.133333        0.551333

@@ -1,0 +1,13 @@
+stage,step_name,main_output,decision
+1,Baseline audit,"Class distribution, class weights, balancing counts, precision check.",Dataset is highly imbalanced; class weighting and sampling are justified.
+2,Data processing audit,"Target rule verified, leakage check passed, split consistency verified.",Proceed with modelling experiments.
+3,Feature inspection,Feature ranking and feature-set candidates generated.,Do not remove features without validation testing.
+4,Feature-set experiments,All 8 combined features compared against reduced feature sets.,Keep all 8 combined features.
+5,CatBoost balancing experiments,"Class weighting, undersampling, and oversampling compared.",3:1 not-at-risk undersampling with ratio weight selected.
+6,XGBoost and Random Forest,Separate comparison models trained and validated.,Neither model outperformed CatBoost.
+7,Model validation comparison,"CatBoost, XGBoost, and Random Forest validation results compared.",CatBoost remained the best validation model.
+8,Final CatBoost test evaluation,Best CatBoost evaluated on test set.,CatBoost became the final classifier.
+9,Soft-voting ensemble,Ensemble tested against final CatBoost.,Ensemble was not selected because CatBoost had better recall and PR-AUC.
+10,Additional CatBoost tuning,Tuning tested under best balancing setup.,Did not improve enough to replace Step 5 best CatBoost.
+11,Additional undersampling ratios,"2:1, 4:1, and 6:1 ratios tested.",3:1 ratio-weight CatBoost remained best.
+13,Probability calibration,"Uncalibrated, sigmoid, and isotonic probabilities compared.",Use isotonic probability for app risk bands.

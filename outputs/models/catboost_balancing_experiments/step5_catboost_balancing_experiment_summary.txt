@@ -1,0 +1,49 @@
+STEP 5 CATBOOST BALANCING EXPERIMENT SUMMARY
+
+Purpose:
+This experiment compares class weighting, undersampling, and oversampling strategies for the final combined CatBoost feature set.
+
+Important methodological note:
+Only the training split was sampled. The validation split was kept unchanged. The test split was not used.
+
+Final combined features used:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Best experiment by recall >= 0.70 rule:
+- Experiment: oversample_at_risk_3_to_1_ratio_class_weight
+- Threshold: 0.49
+- Precision: 0.123288
+- Recall: 0.705882
+- F1-score: 0.209913
+
+Best experiment by recall >= 0.65 rule:
+- Experiment: undersample_not_at_risk_3_to_1_ratio_class_weight
+- Threshold: 0.56
+- Precision: 0.137097
+- Recall: 0.666667
+- F1-score: 0.227425
+
+Best experiment by recall >= 0.60 rule:
+- Experiment: undersample_not_at_risk_5_to_1_ratio_class_weight
+- Threshold: 0.59
+- Precision: 0.146919
+- Recall: 0.607843
+- F1-score: 0.236641
+
+Best experiment by validation PR-AUC:
+- Experiment: undersample_not_at_risk_5_to_1_no_class_weight
+- PR-AUC: 0.181776
+
+Best experiment by validation ROC-AUC:
+- Experiment: undersample_not_at_risk_3_to_1_no_class_weight
+- ROC-AUC: 0.798357
+
+Next action:
+Use these validation results to choose which CatBoost balancing strategy should be tested on the final test set after model comparison.

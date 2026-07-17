@@ -1,0 +1,4 @@
+Best epoch: 177
+Best validation ROC-AUC: 0.792993
+Positive class weight: 19.251232
+Gender mapping: {'1.0': 0, '2.0': 1}

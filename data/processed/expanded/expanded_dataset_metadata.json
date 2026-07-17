@@ -1,0 +1,40 @@
+{
+  "raw_path": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/raw/SNSdatasetENG_161217.sav",
+  "all_rows_shape": [
+    6664,
+    84
+  ],
+  "usable_rows_shape": [
+    6424,
+    84
+  ],
+  "target_rule": "target_at_risk = 1 if bsmas_total >= 19 else 0, with bsmas_total requiring all six BSMAS items",
+  "never_input_columns": [
+    "FB1",
+    "FB2",
+    "FB3",
+    "FB4",
+    "FB5",
+    "FB6",
+    "bsmas_total",
+    "target_at_risk"
+  ],
+  "current_8_features": [
+    "C37_weekday_sum",
+    "C37_weekend_sum",
+    "Weekly_SNS_time2",
+    "SNS_use",
+    "Age",
+    "Gender",
+    "RSES_sum",
+    "CESD_sum"
+  ],
+  "candidate_input_column_count": 68,
+  "outputs": {
+    "all_rows": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded/modeling_dataset_expanded_all_rows.csv",
+    "usable_rows": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded/modeling_dataset_expanded_usable_rows.csv",
+    "missing_summary": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded/expanded_missing_summary.csv",
+    "target_distribution": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded/expanded_target_distribution.csv",
+    "feature_dictionary": "/mnt/data/adolescent_sm_risk_project_v2_full/adolescent_sm_risk_project_v2/data/processed/expanded/expanded_feature_dictionary.csv"
+  }
+}

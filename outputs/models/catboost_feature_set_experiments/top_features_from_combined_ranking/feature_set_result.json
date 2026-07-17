@@ -1,0 +1,72 @@
+{
+    "feature_set_name": "top_features_from_combined_ranking",
+    "features": [
+        "Weekly_SNS_time2",
+        "CESD_sum",
+        "RSES_sum",
+        "Gender",
+        "C37_weekend_sum"
+    ],
+    "number_of_features": 5,
+    "categorical_features": [
+        "Gender"
+    ],
+    "train_not_at_risk_count": 3908,
+    "train_at_risk_count": 203,
+    "positive_class_weight": 19.251231527093594,
+    "best_iteration": 5,
+    "validation_roc_auc": 0.7752631790421086,
+    "validation_pr_auc": 0.13977136293952788,
+    "default_threshold_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.7117818889970788,
+        "precision": 0.1111111111111111,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.1912568306010929,
+        "true_negatives": 696,
+        "false_positives": 280,
+        "false_negatives": 16,
+        "true_positives": 35,
+        "predicted_at_risk": 315,
+        "actual_at_risk": 51
+    },
+    "best_f1_threshold": {
+        "threshold": 0.55,
+        "accuracy": 0.9152872444011685,
+        "precision": 0.20967741935483872,
+        "recall": 0.2549019607843137,
+        "f1_score": 0.23008849557522124,
+        "true_negatives": 927.0,
+        "false_positives": 49.0,
+        "false_negatives": 38.0,
+        "true_positives": 13.0,
+        "predicted_at_risk": 62.0,
+        "actual_at_risk": 51.0
+    },
+    "best_precision_with_recall_at_least_0_65": {
+        "threshold": 0.5,
+        "accuracy": 0.7117818889970788,
+        "precision": 0.1111111111111111,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.1912568306010929,
+        "true_negatives": 696.0,
+        "false_positives": 280.0,
+        "false_negatives": 16.0,
+        "true_positives": 35.0,
+        "predicted_at_risk": 315.0,
+        "actual_at_risk": 51.0
+    },
+    "best_precision_with_recall_at_least_0_60": {
+        "threshold": 0.5,
+        "accuracy": 0.7117818889970788,
+        "precision": 0.1111111111111111,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.1912568306010929,
+        "true_negatives": 696.0,
+        "false_positives": 280.0,
+        "false_negatives": 16.0,
+        "true_positives": 35.0,
+        "predicted_at_risk": 315.0,
+        "actual_at_risk": 51.0
+    }
+}

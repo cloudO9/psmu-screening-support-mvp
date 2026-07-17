@@ -1,0 +1,40 @@
+{
+    "feature_group": "combined",
+    "model": "tabm",
+    "best_validation_roc_auc": 0.792992606878817,
+    "best_epoch": 177,
+    "validation_metrics": {
+        "accuracy": 0.7293086660175268,
+        "precision": 0.11784511784511785,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.20114942528735633,
+        "roc_auc": 0.792992606878817,
+        "confusion_matrix": [
+            [
+                714,
+                262
+            ],
+            [
+                16,
+                35
+            ]
+        ]
+    },
+    "test_metrics": {
+        "accuracy": 0.7153965785381027,
+        "precision": 0.10236220472440945,
+        "recall": 0.6190476190476191,
+        "f1_score": 0.17567567567567569,
+        "roc_auc": 0.7369531077625926,
+        "confusion_matrix": [
+            [
+                881,
+                342
+            ],
+            [
+                24,
+                39
+            ]
+        ]
+    }
+}

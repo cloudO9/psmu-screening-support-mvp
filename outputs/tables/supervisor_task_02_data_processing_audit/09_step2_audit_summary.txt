@@ -1,0 +1,33 @@
+STEP 2 DATA PROCESSING AUDIT SUMMARY
+
+BSMAS total mismatch count: 0
+Target mismatch count: 0
+Leakage risk count in declared combined features: 0
+Split consistency issue count: 0
+Split overlap issue count: 0
+Note: duplicate response patterns across splits were checked, but they are not treated as confirmed respondent overlap because the saved split files do not contain a unique respondent ID.
+Total duplicate response patterns observed across split comparisons: 35
+Missing values in combined features across train, validation, and test: 1024
+
+Expected combined features:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Target-related columns excluded from model input features:
+- FB1
+- FB2
+- FB3
+- FB4
+- FB5
+- FB6
+- bsmas_total
+- target_at_risk
+
+Model script checks requiring attention:
+No script-level issues requiring attention were detected.

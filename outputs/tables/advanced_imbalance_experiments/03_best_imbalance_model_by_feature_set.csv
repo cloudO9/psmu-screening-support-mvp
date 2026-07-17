@@ -1,0 +1,4 @@
+feature_set_name,model_name,feature_count,train_rows,train_positive,train_negative,class_weights,threshold_selection_rule,roc_auc,pr_auc,threshold,precision,recall,f1,tn,fp,fn,tp,predicted_positive_count
+combined_expanded_sums_no_items,catboost_under_5to1_ratio_weight,25,1218,203,1015,"[1.0, 5.0]",max_f1_with_recall_at_least_0.6,0.8051972838315654,0.16086725795195378,0.52,0.15656565656565657,0.6078431372549019,0.24899598393574296,809.0,167.0,20.0,31.0,198.0
+combined_item_level_no_sums,catboost_under_2to1_ratio_weight,38,609,203,406,"[1.0, 2.0]",max_f1_with_recall_at_least_0.6,0.8371303439408551,0.27592718500963814,0.61,0.1827956989247312,0.6666666666666666,0.2869198312236287,824.0,152.0,17.0,34.0,186.0
+current_8_baseline,catboost_original_ratio_weight,8,4111,203,3908,"[1.0, 19.251231527093594]",max_f1_with_recall_at_least_0.6,0.7607682417229187,0.13021417444698194,0.42,0.11578947368421053,0.6470588235294118,0.19642857142857142,724.0,252.0,18.0,33.0,285.0

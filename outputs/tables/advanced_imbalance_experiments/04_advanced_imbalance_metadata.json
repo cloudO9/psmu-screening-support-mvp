@@ -1,0 +1,21 @@
+{
+  "train_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\train.csv",
+  "validation_path": "C:\\FYP\\psmu_v2\\data\\processed\\expanded_shared_splits\\validation.csv",
+  "feature_set_path": "C:\\FYP\\psmu_v2\\outputs\\tables\\expanded_feature_screening\\07_feature_set_definitions_for_next_experiment.csv",
+  "selected_feature_sets": [
+    "current_8_baseline",
+    "combined_item_level_no_sums",
+    "combined_expanded_sums_no_items"
+  ],
+  "target_col": "target_at_risk",
+  "source_id_col": "source_row_id",
+  "random_state": 42,
+  "min_recall_for_threshold_selection": 0.6,
+  "test_set_used": false,
+  "notes": [
+    "Advanced imbalance experiments use train and validation only.",
+    "The test split is not loaded or touched in this script.",
+    "Thresholds are selected on validation using max F1 subject to recall >= 0.60.",
+    "Final model should not be selected until repeated CV and final untouched test evaluation are completed."
+  ]
+}

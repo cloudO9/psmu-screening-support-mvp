@@ -1,0 +1,39 @@
+STEP 14 FINAL MODEL SUMMARY
+
+Final selected model:
+- Model: CatBoost
+- Version: catboost_undersample_not_at_risk_3_to_1_ratio_class_weight
+- Classification threshold: 0.56
+
+Final selected features:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Final test performance:
+- Accuracy: 0.789269
+- Precision: 0.131206
+- Recall: 0.587302
+- F1-score: 0.214493
+- ROC-AUC: 0.752339
+- PR-AUC: 0.180987
+- True positives: 37
+- False positives: 245
+- False negatives: 26
+- True negatives: 978
+
+Risk-band decision:
+Use isotonic calibrated probability for low, medium, and high risk display.
+- Low risk: isotonic_probability < 0.10 | observed test at-risk rate: 0.027778
+- Medium risk: 0.10 <= isotonic_probability < 0.20 | observed test at-risk rate: 0.111111
+- High risk: isotonic_probability >= 0.20 | observed test at-risk rate: 0.274194
+
+Final interpretation:
+The final system remains a binary screening tool, not a diagnostic system. The risk bands are probability-based app outputs and do not change the training task into three-class classification.
+
+Final summary tables saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\tables\final_model_summary

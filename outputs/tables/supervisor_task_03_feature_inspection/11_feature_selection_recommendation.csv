@@ -1,0 +1,9 @@
+feature,catboost_importance,catboost_rank,permutation_importance_mean_average_precision,permutation_importance_std_average_precision,permutation_rank_average_precision,mutual_information_score,mutual_information_rank,recommendation,reason
+Weekly_SNS_time2,29.470681,1,0.036975,0.015638,2,0.016504,1,keep_for_next_model_experiment,The feature ranks within the top half in at least two feature-importance checks.
+CESD_sum,23.563308,2,0.039333,0.01262,1,0.015376,2,keep_for_next_model_experiment,The feature ranks within the top half in at least two feature-importance checks.
+RSES_sum,23.276652,3,-0.008399,0.009562,8,0.005144,3,keep_for_next_model_experiment,The feature ranks within the top half in at least two feature-importance checks.
+Gender,6.355,4,-0.008363,0.008375,7,0.001433,5,review_but_do_not_remove_yet,"The feature does not consistently rank highly, but it should not be removed without testing a reduced feature model."
+C37_weekend_sum,5.313725,5,-0.000521,0.002831,4,0.0,7,review_but_do_not_remove_yet,"The feature does not consistently rank highly, but it should not be removed without testing a reduced feature model."
+Age,5.254645,6,-0.004082,0.005418,6,0.0,8,review_but_do_not_remove_yet,"The feature does not consistently rank highly, but it should not be removed without testing a reduced feature model."
+C37_weekday_sum,3.883978,7,-0.002577,0.004254,5,0.001629,4,review_but_do_not_remove_yet,"The feature does not consistently rank highly, but it should not be removed without testing a reduced feature model."
+SNS_use,2.882011,8,0.000278,0.002033,3,0.000416,6,review_but_do_not_remove_yet,"The feature does not consistently rank highly, but it should not be removed without testing a reduced feature model."

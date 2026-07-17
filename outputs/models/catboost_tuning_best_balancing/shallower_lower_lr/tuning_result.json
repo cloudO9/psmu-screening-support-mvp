@@ -1,0 +1,92 @@
+{
+    "config": {
+        "config_name": "shallower_lower_lr",
+        "depth": 3,
+        "learning_rate": 0.02,
+        "l2_leaf_reg": 5,
+        "random_strength": 1,
+        "bagging_temperature": 1,
+        "border_count": 128
+    },
+    "features": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "Weekly_SNS_time2",
+        "SNS_use",
+        "Age",
+        "Gender",
+        "RSES_sum",
+        "CESD_sum"
+    ],
+    "sampling_method": "undersample_not_at_risk",
+    "sampling_ratio": 3,
+    "positive_class_weight": 3.0,
+    "best_iteration": 115,
+    "validation_roc_auc": 0.7951221472195436,
+    "validation_pr_auc": 0.1560537669703795,
+    "default_threshold_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.7263875365141188,
+        "precision": 0.11666666666666667,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.19943019943019943,
+        "true_negatives": 711,
+        "false_positives": 265,
+        "false_negatives": 16,
+        "true_positives": 35,
+        "predicted_at_risk": 300,
+        "actual_at_risk": 51
+    },
+    "best_f1_threshold": {
+        "threshold": 0.65,
+        "accuracy": 0.887049659201558,
+        "precision": 0.18446601941747573,
+        "recall": 0.37254901960784315,
+        "f1_score": 0.24675324675324675,
+        "true_negatives": 892.0,
+        "false_positives": 84.0,
+        "false_negatives": 32.0,
+        "true_positives": 19.0,
+        "predicted_at_risk": 103.0,
+        "actual_at_risk": 51.0
+    },
+    "best_precision_with_recall_at_least_0_70": {
+        "threshold": 0.46,
+        "accuracy": 0.6718597857838364,
+        "precision": 0.10714285714285714,
+        "recall": 0.7647058823529411,
+        "f1_score": 0.18795180722891566,
+        "true_negatives": 651.0,
+        "false_positives": 325.0,
+        "false_negatives": 12.0,
+        "true_positives": 39.0,
+        "predicted_at_risk": 364.0,
+        "actual_at_risk": 51.0
+    },
+    "best_precision_with_recall_at_least_0_65": {
+        "threshold": 0.5,
+        "accuracy": 0.7263875365141188,
+        "precision": 0.11666666666666667,
+        "recall": 0.6862745098039216,
+        "f1_score": 0.19943019943019943,
+        "true_negatives": 711.0,
+        "false_positives": 265.0,
+        "false_negatives": 16.0,
+        "true_positives": 35.0,
+        "predicted_at_risk": 300.0,
+        "actual_at_risk": 51.0
+    },
+    "best_precision_with_recall_at_least_0_60": {
+        "threshold": 0.56,
+        "accuracy": 0.7828627069133398,
+        "precision": 0.13559322033898305,
+        "recall": 0.6274509803921569,
+        "f1_score": 0.2229965156794425,
+        "true_negatives": 772.0,
+        "false_positives": 204.0,
+        "false_negatives": 19.0,
+        "true_positives": 32.0,
+        "predicted_at_risk": 236.0,
+        "actual_at_risk": 51.0
+    }
+}

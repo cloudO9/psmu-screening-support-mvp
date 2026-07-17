@@ -1,0 +1,44 @@
+STEP 3 FEATURE INSPECTION SUMMARY
+
+Scope:
+This audit inspected the current combined feature set used by the final CatBoost model.
+
+Current combined features:
+- C37_weekday_sum
+- C37_weekend_sum
+- Weekly_SNS_time2
+- SNS_use
+- Age
+- Gender
+- RSES_sum
+- CESD_sum
+
+Target-related columns excluded from model input:
+- FB1
+- FB2
+- FB3
+- FB4
+- FB5
+- FB6
+- bsmas_total
+- target_at_risk
+
+Final CatBoost model loaded from: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\models\catboost_combined_tuned\model.joblib
+Total missing values in combined features across train, validation, and test: 1024
+Number of high-correlation numeric feature pairs: 0
+
+Top CatBoost internal importance feature: Weekly_SNS_time2
+Top validation permutation importance feature: CESD_sum
+Top mutual information feature: Weekly_SNS_time2
+
+Feature selection note:
+No feature is removed at this stage. The next step should test reduced feature sets using the validation set.
+
+Recommended feature sets for the next model experiment:
+- current_all_8_combined_features: C37_weekday_sum, C37_weekend_sum, Weekly_SNS_time2, SNS_use, Age, Gender, RSES_sum, CESD_sum
+- top_features_from_combined_ranking: Weekly_SNS_time2, CESD_sum, RSES_sum, Gender, C37_weekend_sum
+- top_5_catboost_importance: Weekly_SNS_time2, CESD_sum, RSES_sum, Gender, C37_weekend_sum
+- top_5_permutation_importance: CESD_sum, Weekly_SNS_time2, SNS_use, C37_weekend_sum, C37_weekday_sum
+
+Tables saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\tables\supervisor_task_03_feature_inspection
+Figures saved to: C:\Users\Admin\Desktop\adolescent_sm_risk_project_v2\outputs\figures\supervisor_task_03_feature_inspection

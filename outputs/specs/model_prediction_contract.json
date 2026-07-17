@@ -1,0 +1,581 @@
+{
+  "contract_name": "psmu_model_prediction_contract",
+  "project": "Problematic Social Media Use screening-support model",
+  "final_model": {
+    "model_label": "final_tuned_catboost_run22",
+    "model_family": "CatBoostClassifier",
+    "model_file": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_catboost_model.cbm",
+    "feature_list_file": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_feature_list.csv",
+    "feature_count": 38,
+    "feature_order": [
+      "C37_weekday_sum",
+      "C37_weekend_sum",
+      "C38a_R",
+      "C38b_R",
+      "C39a",
+      "C40a",
+      "Weekly_Internet_time2",
+      "Weekly_SNS_time2",
+      "Internet_use",
+      "SNS_use",
+      "internet_total_days",
+      "weekend_heavy_ratio",
+      "weekend_minus_weekday_hours",
+      "weekly_sns_to_internet_ratio",
+      "sns_hours_per_sns_day",
+      "sns_30day_avg_daily_hours",
+      "Age",
+      "Gender",
+      "RSES1",
+      "RSES2",
+      "RSES3",
+      "RSES4",
+      "RSES5",
+      "RSES6",
+      "RSES7",
+      "RSES8",
+      "RSES9",
+      "RSES10",
+      "CESD1",
+      "CESD2",
+      "CESD3",
+      "CESD4",
+      "CESD5",
+      "CESD6",
+      "rses_positive_statement_mean_raw",
+      "rses_negative_statement_mean_raw",
+      "cesd_affective_mean",
+      "cesd_effort_concentration_mean"
+    ],
+    "metadata": {
+      "final_model": "CatBoostClassifier",
+      "model_label": "final_tuned_catboost_run22",
+      "feature_set": "combined_item_level_no_sums",
+      "feature_count": 38,
+      "training_strategy": "5:1 training-only undersampling",
+      "class_weight_mode": "sqrt_ratio_weight",
+      "iterations": 305,
+      "learning_rate": 0.03,
+      "depth": 4,
+      "l2_leaf_reg": 3,
+      "random_strength": 2.0,
+      "border_count": 128,
+      "primary_screening_threshold": 0.3,
+      "balanced_comparison_threshold": 0.42,
+      "target": "target_at_risk, defined from BSMAS total >= 19",
+      "leakage_control": "FB1 to FB6, bsmas_total and target_at_risk excluded from model inputs.",
+      "test_set_policy": "Test set used only after model selection was frozen."
+    }
+  },
+  "input_requirements": {
+    "base_inputs": [
+      {
+        "base_input_name": "age",
+        "input_group": "demographic",
+        "questionnaire_label": "Age",
+        "suggested_question": "What is your age?",
+        "allowed_input_type": "number",
+        "unit": "years",
+        "frontend_control": "number_input",
+        "manual_review_required": false
+      },
+      {
+        "base_input_name": "gender",
+        "input_group": "demographic",
+        "questionnaire_label": "Gender",
+        "suggested_question": "What is your gender?",
+        "allowed_input_type": "categorical",
+        "unit": "coded category matching training data",
+        "frontend_control": "select",
+        "manual_review_required": false
+      },
+      {
+        "base_input_name": "CESD1",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 1",
+        "suggested_question": "Use the validated wording for CESD1 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "CESD2",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 2",
+        "suggested_question": "Use the validated wording for CESD2 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "CESD3",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 3",
+        "suggested_question": "Use the validated wording for CESD3 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "CESD4",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 4",
+        "suggested_question": "Use the validated wording for CESD4 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "CESD5",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 5",
+        "suggested_question": "Use the validated wording for CESD5 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "CESD6",
+        "input_group": "depressive_symptoms",
+        "questionnaire_label": "CES-D item 6",
+        "suggested_question": "Use the validated wording for CESD6 from the original CES-D questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "weekday_internet_hours",
+        "input_group": "internet_use",
+        "questionnaire_label": "Typical weekday internet use",
+        "suggested_question": "On a typical weekday, about how many hours do you use the internet?",
+        "allowed_input_type": "number",
+        "unit": "hours",
+        "frontend_control": "number_input",
+        "manual_review_required": false
+      },
+      {
+        "base_input_name": "weekday_internet_sum",
+        "input_group": "internet_use",
+        "questionnaire_label": "Weekday internet use sum",
+        "suggested_question": "Enter the weekday internet-use sum as computed from the daily internet-use items.",
+        "allowed_input_type": "number",
+        "unit": "dataset-coded sum",
+        "frontend_control": "computed_or_number_input",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "weekend_internet_hours",
+        "input_group": "internet_use",
+        "questionnaire_label": "Typical weekend internet use",
+        "suggested_question": "On a typical weekend day, about how many hours do you use the internet?",
+        "allowed_input_type": "number",
+        "unit": "hours",
+        "frontend_control": "number_input",
+        "manual_review_required": false
+      },
+      {
+        "base_input_name": "weekend_internet_sum",
+        "input_group": "internet_use",
+        "questionnaire_label": "Weekend internet use sum",
+        "suggested_question": "Enter the weekend internet-use sum as computed from the daily internet-use items.",
+        "allowed_input_type": "number",
+        "unit": "dataset-coded sum",
+        "frontend_control": "computed_or_number_input",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "weekly_internet_time",
+        "input_group": "internet_use",
+        "questionnaire_label": "Weekly internet time",
+        "suggested_question": "Weekly internet time should be computed using the same formula used in the modelling dataset.",
+        "allowed_input_type": "number",
+        "unit": "hours per week",
+        "frontend_control": "computed_backend_feature",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES1",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 1",
+        "suggested_question": "Use the validated wording for RSES1 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES10",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 10",
+        "suggested_question": "Use the validated wording for RSES10 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES2",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 2",
+        "suggested_question": "Use the validated wording for RSES2 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES3",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 3",
+        "suggested_question": "Use the validated wording for RSES3 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES4",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 4",
+        "suggested_question": "Use the validated wording for RSES4 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES5",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 5",
+        "suggested_question": "Use the validated wording for RSES5 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES6",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 6",
+        "suggested_question": "Use the validated wording for RSES6 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES7",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 7",
+        "suggested_question": "Use the validated wording for RSES7 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES8",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 8",
+        "suggested_question": "Use the validated wording for RSES8 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "RSES9",
+        "input_group": "self_esteem",
+        "questionnaire_label": "RSES item 9",
+        "suggested_question": "Use the validated wording for RSES9 from the original RSES questionnaire/codebook.",
+        "allowed_input_type": "ordinal",
+        "unit": "Likert-coded response matching training data",
+        "frontend_control": "radio_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "sns_days_last_week",
+        "input_group": "sns_use",
+        "questionnaire_label": "Social media days used last week",
+        "suggested_question": "On how many days in the past week did you use social media?",
+        "allowed_input_type": "integer",
+        "unit": "days",
+        "frontend_control": "number_input",
+        "manual_review_required": false
+      },
+      {
+        "base_input_name": "sns_hours_last_30_days",
+        "input_group": "sns_use",
+        "questionnaire_label": "Social media use in the last 30 days",
+        "suggested_question": "According to the dataset coding, record the social media use value corresponding to C40a.",
+        "allowed_input_type": "number",
+        "unit": "dataset-coded hours/value",
+        "frontend_control": "number_input",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "sns_use",
+        "input_group": "sns_use",
+        "questionnaire_label": "Social media use",
+        "suggested_question": "Record the social media use value corresponding to the original SNS_use variable.",
+        "allowed_input_type": "number_or_category",
+        "unit": "dataset-coded value",
+        "frontend_control": "number_or_select",
+        "manual_review_required": true
+      },
+      {
+        "base_input_name": "weekly_sns_time",
+        "input_group": "sns_use",
+        "questionnaire_label": "Weekly social media time",
+        "suggested_question": "Weekly social media time should be computed using the same formula used in the modelling dataset.",
+        "allowed_input_type": "number",
+        "unit": "hours per week",
+        "frontend_control": "computed_backend_feature",
+        "manual_review_required": true
+      }
+    ],
+    "engineered_features": [
+      {
+        "feature_name": "Internet_use",
+        "feature_category": "internet_use_engineered",
+        "dependencies_or_base_inputs": "Internet_use",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: Internet_use",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "internet_total_days",
+        "feature_category": "internet_use_engineered",
+        "dependencies_or_base_inputs": "internet_total_days",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: internet_total_days",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "weekend_heavy_ratio",
+        "feature_category": "ratio_engineered",
+        "dependencies_or_base_inputs": "C37_weekend_sum; C37_weekday_sum",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: C37_weekend_sum; C37_weekday_sum",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "weekend_minus_weekday_hours",
+        "feature_category": "other_model_feature",
+        "dependencies_or_base_inputs": "weekend_minus_weekday_hours",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: weekend_minus_weekday_hours",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "weekly_sns_to_internet_ratio",
+        "feature_category": "social_media_use_engineered",
+        "dependencies_or_base_inputs": "Weekly_SNS_time2; Weekly_Internet_time2",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: Weekly_SNS_time2; Weekly_Internet_time2",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "sns_hours_per_sns_day",
+        "feature_category": "social_media_use_engineered",
+        "dependencies_or_base_inputs": "Weekly_SNS_time2; C39a",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: Weekly_SNS_time2; C39a",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "sns_30day_avg_daily_hours",
+        "feature_category": "social_media_use_engineered",
+        "dependencies_or_base_inputs": "C40a",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: C40a",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "rses_positive_statement_mean_raw",
+        "feature_category": "self_esteem_engineered",
+        "dependencies_or_base_inputs": "RSES item subset used in feature engineering script",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: RSES item subset used in feature engineering script",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "rses_negative_statement_mean_raw",
+        "feature_category": "self_esteem_engineered",
+        "dependencies_or_base_inputs": "RSES item subset used in feature engineering script",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: RSES item subset used in feature engineering script",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "cesd_affective_mean",
+        "feature_category": "depressive_symptom_engineered",
+        "dependencies_or_base_inputs": "CESD item subset used in feature engineering script",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: CESD item subset used in feature engineering script",
+        "manual_review_required": true
+      },
+      {
+        "feature_name": "cesd_effort_concentration_mean",
+        "feature_category": "depressive_symptom_engineered",
+        "dependencies_or_base_inputs": "CESD item subset used in feature engineering script",
+        "backend_action": "compute_from_base_inputs_then_pass_to_model",
+        "formula_or_processing_note": "Dependencies: CESD item subset used in feature engineering script",
+        "manual_review_required": true
+      }
+    ],
+    "forbidden_inputs": [
+      "FB1",
+      "FB2",
+      "FB3",
+      "FB4",
+      "FB5",
+      "FB6",
+      "bsmas_total",
+      "target_at_risk",
+      "source_row_id"
+    ],
+    "critical_rule": "The backend must pass features to CatBoost in the exact saved feature order."
+  },
+  "prediction_logic": {
+    "primary_screening_threshold_raw_probability": 0.3,
+    "balanced_comparison_threshold_raw_probability": 0.42,
+    "screening_flag_rule": "raw_model_probability >= 0.30",
+    "screening_decision_labels": {
+      "true": "flag_for_human_review",
+      "false": "not_flagged_by_screening_threshold"
+    }
+  },
+  "calibration_and_risk_bands": {
+    "calibration_method": "sigmoid",
+    "probability_used_for_risk_bands": "sigmoid_calibrated_probability",
+    "risk_bands": {
+      "low": "p < 0.05",
+      "watchlist": "0.05 <= p < 0.10",
+      "elevated": "0.10 <= p < 0.20",
+      "high": "p >= 0.20"
+    },
+    "calibration_config": {
+      "final_calibration_method": "sigmoid",
+      "reason": "Sigmoid calibration was selected because it gave the best test-set probability quality among the calibrated methods, with lower test Brier score, log loss and ECE than isotonic calibration.",
+      "binary_screening_threshold": 0.3,
+      "balanced_comparison_threshold": 0.42,
+      "risk_band_probability_source": "prob_sigmoid",
+      "risk_bands": {
+        "low": "p < 0.05",
+        "watchlist": "0.05 <= p < 0.10",
+        "elevated": "0.10 <= p < 0.20",
+        "high": "p >= 0.20"
+      },
+      "important_note": "The binary screening decision uses the raw model probability threshold. The sigmoid calibrated probability is used for communication and risk-band display."
+    }
+  },
+  "validation_requirements": [
+    "Reject or flag missing required base inputs.",
+    "Reject forbidden inputs if sent by the client.",
+    "Validate age as numeric.",
+    "Validate gender using the same coding as the training dataset.",
+    "Validate RSES and CES-D item responses using the original scale coding.",
+    "Validate internet and SNS use values against plausible ranges.",
+    "Compute engineered features before prediction.",
+    "Apply the same missing-value handling used during model training."
+  ],
+  "safety_and_communication": {
+    "non_diagnostic_disclaimer": "The model output is not a clinical diagnosis. It is a screening-support indicator intended to support human review.",
+    "recommended_user_message": "This result suggests whether the adolescent should be considered for further review. It should not be interpreted as a diagnosis of problematic social media use.",
+    "human_review_required": true
+  },
+  "source_configs": {
+    "threshold_config": {
+      "model_label": "final_tuned_catboost_run22",
+      "final_selected_model_file": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_catboost_model.cbm",
+      "final_selected_feature_list": "C:\\FYP\\psmu_v2\\outputs\\models\\final_selected_model\\final_selected_feature_list.csv",
+      "primary_screening_threshold": 0.3,
+      "balanced_comparison_threshold": 0.42,
+      "primary_threshold_selection_rule": "Selected from validation operating-point analysis as the best practical high-recall screening point with validation recall >= 0.70.",
+      "balanced_threshold_selection_rule": "Selected from validation as max F1 with validation recall >= 0.60.",
+      "important_note": "The model was selected before final test evaluation. The primary screening threshold is lower than the balanced threshold because the system is intended to flag possible at-risk adolescents for human review, not to diagnose."
+    },
+    "backend_schema_from_mapping_step": {
+      "model_input_contract_name": "psmu_final_catboost_input_contract",
+      "final_model": "final_tuned_catboost_run22",
+      "model_feature_count": 38,
+      "feature_order_required_by_model": [
+        "C37_weekday_sum",
+        "C37_weekend_sum",
+        "C38a_R",
+        "C38b_R",
+        "C39a",
+        "C40a",
+        "Weekly_Internet_time2",
+        "Weekly_SNS_time2",
+        "Internet_use",
+        "SNS_use",
+        "internet_total_days",
+        "weekend_heavy_ratio",
+        "weekend_minus_weekday_hours",
+        "weekly_sns_to_internet_ratio",
+        "sns_hours_per_sns_day",
+        "sns_30day_avg_daily_hours",
+        "Age",
+        "Gender",
+        "RSES1",
+        "RSES2",
+        "RSES3",
+        "RSES4",
+        "RSES5",
+        "RSES6",
+        "RSES7",
+        "RSES8",
+        "RSES9",
+        "RSES10",
+        "CESD1",
+        "CESD2",
+        "CESD3",
+        "CESD4",
+        "CESD5",
+        "CESD6",
+        "rses_positive_statement_mean_raw",
+        "rses_negative_statement_mean_raw",
+        "cesd_affective_mean",
+        "cesd_effort_concentration_mean"
+      ],
+      "forbidden_inputs": [
+        "FB1",
+        "FB2",
+        "FB3",
+        "FB4",
+        "FB5",
+        "FB6",
+        "bsmas_total",
+        "source_row_id",
+        "target_at_risk"
+      ],
+      "screening_threshold_raw_probability": 0.3,
+      "balanced_comparison_threshold_raw_probability": 0.42,
+      "calibrated_probability_method": "sigmoid",
+      "risk_bands": {
+        "low": "p < 0.05",
+        "watchlist": "0.05 <= p < 0.10",
+        "elevated": "0.10 <= p < 0.20",
+        "high": "p >= 0.20"
+      },
+      "backend_requirement": [
+        "Validate all raw inputs.",
+        "Use the same coding as the training dataset.",
+        "Compute engineered features before model prediction.",
+        "Pass features to CatBoost in the exact saved feature order.",
+        "Use raw model probability >= 0.30 for the primary screening flag.",
+        "Use sigmoid calibrated probability for risk-band display.",
+        "Do not use BSMAS items as model inputs.",
+        "Show non-diagnostic wording in the app."
+      ]
+    }
+  }
+}

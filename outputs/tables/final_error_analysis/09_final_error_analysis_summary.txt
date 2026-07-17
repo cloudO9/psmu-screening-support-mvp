@@ -1,0 +1,71 @@
+Final error analysis complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\final_error_analysis
+Figure folder: C:\FYP\psmu_v2\outputs\figures\final_error_analysis
+
+Confusion group summary:
+         group  count  percentage_of_test                                                      meaning
+ true_positive     38            0.029549 At-risk adolescent correctly flagged by the screening model.
+false_positive    265            0.206065                   Not-at-risk adolescent flagged for review.
+false_negative     25            0.019440            At-risk adolescent missed by the screening model.
+ true_negative    958            0.744946                Not-at-risk adolescent correctly not flagged.
+
+Probability summary:
+confusion_group  count  model_probability_mean  model_probability_median  model_probability_min  model_probability_max  final_calibrated_probability_mean  final_calibrated_probability_median  final_calibrated_probability_min  final_calibrated_probability_max
+ false_negative     25                0.163701                  0.157536               0.024219               0.286970                           0.032535                             0.030432                          0.018525                          0.048912
+ false_positive    265                0.471262                  0.422006               0.300096               0.904287                           0.105595                             0.079260                          0.051295                          0.351465
+  true_negative    958                0.112620                  0.096053               0.007731               0.299656                           0.026824                             0.024224                          0.017415                          0.051213
+  true_positive     38                0.593799                  0.590132               0.301568               0.929082                           0.161431                             0.140596                          0.051569                          0.373317
+
+Risk band summary:
+confusion_group  count  low  watchlist  elevated  high
+ false_negative     25   25          0         0     0
+ false_positive    265    0        170        69    26
+  true_negative    958  954          4         0     0
+  true_positive     38    0         11        17    10
+
+Top false-negative vs true-positive feature contrasts:
+                       contrast        group_a       group_b                     feature_name  group_a_count  group_b_count  group_a_mean  group_b_mean  mean_difference_group_a_minus_group_b  standardized_difference  abs_standardized_difference
+false_negative_vs_true_positive false_negative true_positive            Weekly_Internet_time2             24             33     20.979167     34.742424                             -13.763258                -1.170709                     1.170709
+false_negative_vs_true_positive false_negative true_positive                 Weekly_SNS_time2             22             37     20.022727     35.256757                             -15.234029                -1.118805                     1.118805
+false_negative_vs_true_positive false_negative true_positive   cesd_effort_concentration_mean             24             37      2.065520      2.890778                              -0.825258                -1.071412                     1.071412
+false_negative_vs_true_positive false_negative true_positive                            CESD4             24             37      1.988226      2.942605                              -0.954379                -1.022886                     1.022886
+false_negative_vs_true_positive false_negative true_positive            sns_hours_per_sns_day             22             37      2.704924      4.420125                              -1.715201                -1.005003                     1.005003
+false_negative_vs_true_positive false_negative true_positive        sns_30day_avg_daily_hours             25             38      0.136000      0.179825                              -0.043825                -0.922164                     0.922164
+false_negative_vs_true_positive false_negative true_positive                             C40a             25             38      4.080000      5.394737                              -1.314737                -0.922164                     0.922164
+false_negative_vs_true_positive false_negative true_positive                            CESD6             24             37      2.041667      2.918919                              -0.877252                -0.896429                     0.896429
+false_negative_vs_true_positive false_negative true_positive                           C38b_R             24             38      3.750000      5.184211                              -1.434211                -0.814913                     0.814913
+false_negative_vs_true_positive false_negative true_positive                           C38a_R             24             38      2.895833      4.407895                              -1.512061                -0.792013                     0.792013
+false_negative_vs_true_positive false_negative true_positive                            CESD5             24             37      2.328198      2.918919                              -0.590721                -0.625093                     0.625093
+false_negative_vs_true_positive false_negative true_positive              cesd_affective_mean             24             37      2.351599      2.873033                              -0.521434                -0.587129                     0.587129
+false_negative_vs_true_positive false_negative true_positive                             C39a             23             37      6.826087      7.783784                              -0.957697                -0.582829                     0.582829
+false_negative_vs_true_positive false_negative true_positive                            RSES6             25             38      2.469230      1.926802                               0.542428                 0.542043                     0.542043
+false_negative_vs_true_positive false_negative true_positive rses_negative_statement_mean_raw             25             38      2.345938      2.009045                               0.336893                 0.447701                     0.447701
+
+Top false-positive vs true-negative feature contrasts:
+                       contrast        group_a       group_b                     feature_name  group_a_count  group_b_count  group_a_mean  group_b_mean  mean_difference_group_a_minus_group_b  standardized_difference  abs_standardized_difference
+false_positive_vs_true_negative false_positive true_negative                 Weekly_SNS_time2            261            910     37.557471     17.714835                              19.842636                 1.661448                     1.661448
+false_positive_vs_true_negative false_positive true_negative            sns_hours_per_sns_day            261            910      4.747991      2.410875                               2.337116                 1.627788                     1.627788
+false_positive_vs_true_negative false_positive true_negative        sns_30day_avg_daily_hours            265            948      0.187547      0.131610                               0.055937                 1.458880                     1.458880
+false_positive_vs_true_negative false_positive true_negative                             C40a            265            948      5.626415      3.948312                               1.678103                 1.458880                     1.458880
+false_positive_vs_true_negative false_positive true_negative            Weekly_Internet_time2            252            933     34.335317     19.149518                              15.185800                 1.377992                     1.377992
+false_positive_vs_true_negative false_positive true_negative                           C38a_R            262            952      4.814885      2.596113                               2.218772                 1.309164                     1.309164
+false_positive_vs_true_negative false_positive true_negative                           C38b_R            261            951      5.114943      3.334911                               1.780032                 1.018544                     1.018544
+false_positive_vs_true_negative false_positive true_negative rses_negative_statement_mean_raw            262            946      2.071572      2.766618                              -0.695046                -0.978396                     0.978396
+false_positive_vs_true_negative false_positive true_negative                            RSES6            261            941      1.955212      2.776380                              -0.821168                -0.915243                     0.915243
+false_positive_vs_true_negative false_positive true_negative                            RSES9            255            936      2.069281      2.875184                              -0.805903                -0.817264                     0.817264
+false_positive_vs_true_negative false_positive true_negative   cesd_effort_concentration_mean            264            927      2.227112      1.748614                               0.478498                 0.745406                     0.745406
+false_positive_vs_true_negative false_positive true_negative                            RSES8            260            931      1.996072      2.662819                              -0.666747                -0.732985                     0.732985
+false_positive_vs_true_negative false_positive true_negative                            CESD6            264            925      2.160528      1.610811                               0.549717                 0.724074                     0.724074
+false_positive_vs_true_negative false_positive true_negative                             C39a            264            937      7.727273      6.484525                               1.242748                 0.675642                     0.675642
+false_positive_vs_true_negative false_positive true_negative              cesd_affective_mean            264            926      2.435295      1.918348                               0.516948                 0.672282                     0.672282
+
+Old baseline vs final model group transitions:
+old_baseline_group final_model_group  count
+    false_negative    false_negative     19
+    false_negative     true_positive     10
+    false_positive    false_positive    173
+    false_positive     true_negative     83
+     true_negative    false_positive     92
+     true_negative     true_negative    875
+     true_positive    false_negative      6
+     true_positive     true_positive     28

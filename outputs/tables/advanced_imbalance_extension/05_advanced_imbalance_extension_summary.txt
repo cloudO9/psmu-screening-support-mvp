@@ -1,0 +1,10 @@
+Advanced imbalance extension complete.
+Output folder: C:\FYP\psmu_v2\outputs\tables\advanced_imbalance_extension
+
+Compact ranking:
+            candidate_name            feature_set_name  feature_count  fold_count  pr_auc_mean  pr_auc_std  roc_auc_mean  roc_auc_std  precision_mean  precision_std  recall_mean  recall_std  f1_mean   f1_std    fp_mean   fn_mean   tp_mean  threshold_mean
+final_tuned_catboost_run22 combined_item_level_no_sums             38          15     0.226740    0.047313      0.818387     0.026541        0.179026       0.027188     0.631190    0.026788 0.277925 0.034394 151.200000 18.733333 32.066667        0.394000
+    balanced_random_forest combined_item_level_no_sums             38          15     0.203561    0.024279      0.813625     0.019860        0.164861       0.021751     0.635163    0.024379 0.260976 0.027483 167.000000 18.533333 32.266667        0.545333
+             easy_ensemble combined_item_level_no_sums             38          15     0.195996    0.019768      0.796424     0.023212        0.146054       0.026441     0.640392    0.030372 0.236854 0.034716 196.066667 18.266667 32.533333        0.524000
+ smote_logistic_regression combined_item_level_no_sums             38          15     0.187349    0.019794      0.787392     0.023730        0.144392       0.026613     0.633804    0.034404 0.233574 0.033606 199.533333 18.600000 32.200000        0.580667
+       smote_random_forest combined_item_level_no_sums             38          15     0.187239    0.032057      0.801267     0.024751        0.153411       0.023804     0.671922    0.046190 0.248797 0.030722 192.933333 16.666667 34.133333        0.344667

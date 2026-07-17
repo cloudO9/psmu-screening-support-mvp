@@ -1,0 +1,14 @@
+item,value
+chosen_threshold,0.45
+true_positives,39
+false_positives,375
+false_negatives,24
+true_negatives,848
+predicted_at_risk_count,414
+actual_at_risk_count,63
+precision,0.0942
+recall,0.619
+f1_score,0.1635
+roc_auc,0.7364
+precision_explanation,"Out of 414 students flagged as at risk, 39 were actually at risk."
+recall_explanation,"Out of 63 truly at-risk students, the model caught 39."
